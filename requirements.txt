@@ -1,0 +1,21 @@
+# Pipeline « Modélisation par graphes des associations entre la
+# schistosomiase urogénitale et les infections bactériennes »
+#
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Versions minimales effectivement utilisées pour produire les résultats.
+
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+networkx>=3.0
+matplotlib>=3.7
+openpyxl>=3.1
+
+# Branche B seulement (réseaux de neurones sur graphes).
+# Les GNN sont écrits en PyTorch simple avec une adjacence creuse :
+# PyTorch Geometric n'est pas nécessaire.
+torch>=2.0

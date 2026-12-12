@@ -1,0 +1,37 @@
+Jeu,Graphe principal,Modèle,Type,AUC moyenne,IC bas,IC haut,plis
+ESPEN Nigeria,"spatial, 10 plus proches voisins",Forêt aléatoire,classique,0.6308220878060231,0.5300324960774906,0.7316007094681558,12
+ESPEN Nigeria,"spatial, 10 plus proches voisins",GAT,graphe,0.5989919095914858,0.5155948656506494,0.6827711142489101,12
+ESPEN Nigeria,"spatial, 10 plus proches voisins",GraphSAGE,graphe,0.5963324884943604,0.49818440392169466,0.6958340371174513,12
+ESPEN Nigeria,"spatial, 10 plus proches voisins",Régression logistique,classique,0.582297513233157,0.4695723800410675,0.6964583296056509,12
+ESPEN Nigeria,"spatial, 10 plus proches voisins",Régression + prévalence du groupe,classique,0.5816361870432984,0.4688818104640763,0.698624224153476,12
+ESPEN Nigeria,"spatial, 10 plus proches voisins",GCN,graphe,0.5747695675001424,0.4823243899340479,0.6629869003073312,12
+ESPEN districts,"spatial, 10 plus proches voisins",GCN,graphe,0.6752294806642632,0.5472060367169063,0.7963920101637494,10
+ESPEN districts,"spatial, 10 plus proches voisins",GAT,graphe,0.660477843412626,0.5230069097569098,0.7818504403205491,10
+ESPEN districts,"spatial, 10 plus proches voisins",GraphSAGE,graphe,0.5843257105213627,0.42802209656285745,0.7288355476045693,10
+ESPEN districts,"spatial, 10 plus proches voisins",Forêt aléatoire,classique,0.57942056735535,0.4047140999097521,0.7451558091666787,10
+ESPEN districts,"spatial, 10 plus proches voisins",Régression logistique,classique,0.5389801864801865,0.370419850982351,0.6936422952047953,10
+ESPEN districts,"spatial, 10 plus proches voisins",Régression + prévalence du groupe,classique,0.5389801864801865,0.37037008824508827,0.6929865342990343,10
+Mbita (Kenya),même groupe,Régression + prévalence du groupe,classique,0.5986215962357638,0.5522235716613855,0.6387985716563044,12
+Mbita (Kenya),même groupe,Régression logistique,classique,0.5979802463346986,0.5499041668129135,0.6394810183085964,12
+Mbita (Kenya),même groupe,Forêt aléatoire,classique,0.5416156955299005,0.4550604328316395,0.6053356758242323,12
+Mbita (Kenya),même groupe,GAT,graphe,0.4277388694448001,0.37411869682996113,0.4893344669320129,12
+Mbita (Kenya),même groupe,GraphSAGE,graphe,0.4209320127067105,0.3744980550235553,0.4648888275370045,12
+Mbita (Kenya),même groupe,GCN,graphe,0.4197213147794064,0.3618023567758062,0.4759870173199659,12
+Burkina Faso,"spatial, 10 plus proches voisins",GraphSAGE,graphe,0.8738428916847352,0.8363088495121583,0.9131433993149194,12
+Burkina Faso,"spatial, 10 plus proches voisins",Forêt aléatoire,classique,0.8735531470927599,0.8366719744828731,0.9061140032972402,12
+Burkina Faso,"spatial, 10 plus proches voisins",Régression + prévalence du groupe,classique,0.8610113253473016,0.8256192221592143,0.8953728014493884,12
+Burkina Faso,"spatial, 10 plus proches voisins",Régression logistique,classique,0.8602922968694134,0.823421043517259,0.8956835360373937,12
+Burkina Faso,"spatial, 10 plus proches voisins",GAT,graphe,0.6265481207378162,0.5653739807467646,0.6818728969312559,12
+Burkina Faso,"spatial, 10 plus proches voisins",GCN,graphe,0.5982709281665031,0.528094559181486,0.6567751810915555,12
+DDNTD multi-pays,même groupe,Forêt aléatoire,classique,0.829647435897436,0.80625,0.875,3
+DDNTD multi-pays,même groupe,GraphSAGE,graphe,0.6417122132253711,0.50625,0.8238866396761133,3
+DDNTD multi-pays,même groupe,GCN,graphe,0.5749696356275303,0.5125000000000001,0.6174089068825911,3
+DDNTD multi-pays,même groupe,GAT,graphe,0.4904622132253711,0.13499999999999998,0.8238866396761133,3
+DDNTD multi-pays,même groupe,Régression logistique,classique,0.36037112010796224,0.17611336032388666,0.5,3
+DDNTD multi-pays,même groupe,Régression + prévalence du groupe,classique,0.36037112010796224,0.17611336032388666,0.5,3
+Nos données,même groupe,Régression + prévalence du groupe,classique,0.6178308045027375,0.5003114529284897,0.7594689595869102,8
+Nos données,même groupe,Régression logistique,classique,0.6174801733666927,0.49772296319286696,0.743833236870902,8
+Nos données,même groupe,GraphSAGE,graphe,0.5849064349497484,0.5042294744744318,0.6689589942325709,8
+Nos données,même groupe,Forêt aléatoire,classique,0.5832760532024795,0.4930195545948224,0.694627927460142,8
+Nos données,même groupe,GAT,graphe,0.5253357691489989,0.4165620302418522,0.6767592051097007,8
+Nos données,même groupe,GCN,graphe,0.5196438379266028,0.45208107880634024,0.5964819623315709,8

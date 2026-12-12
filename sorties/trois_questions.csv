@@ -1,0 +1,13 @@
+question,cible,entrées,modèle,AUC,IC bas,IC haut,p (permutation),plis
+A,schistosomiase (positive/négative),variables bactériennes seules,régression log.,0.5932808593410374,0.50984761051266,0.6786750779368765,0.04,10
+A,schistosomiase (positive/négative),variables bactériennes seules,forêt aléatoire,0.5582118377193841,0.5002218722888954,0.6071284534259814,0.13,10
+A,schistosomiase (positive/négative),bactéries + âge + sexe,régression log.,0.5539677350728047,0.4472419332038575,0.6682014747507394,0.25,10
+A,"charge lourde, parmi les parasités",variables bactériennes seules,régression log.,0.4101447089696115,0.33121431724469025,0.48535761185044435,0.99,9
+A,"charge lourde, parmi les parasités",variables bactériennes seules,forêt aléatoire,0.3925527118485871,0.30305026132061064,0.4814365432579581,0.99,9
+A,"charge lourde, parmi les parasités",bactéries + âge + sexe,régression log.,0.4057719491044586,0.2926221254495064,0.5179465565885694,0.96,9
+B,culture bactérienne positive,parasite seul (statut + charge),régression log.,0.49926782536971226,0.4008618754035189,0.5910371712114972,0.52,10
+B,culture bactérienne positive,âge + sexe seuls,régression log.,0.650975694698358,0.5377413599690538,0.7440928250781869,0.01,10
+B,culture bactérienne positive,parasite + âge + sexe,régression log.,0.6456880898299621,0.5566058774061069,0.727411987894573,0.01,10
+B,portage de S. aureus,parasite seul (statut + charge),régression log.,0.4640958969059287,0.39738934907817197,0.5200879006089165,0.73,8
+B,portage de S. aureus,âge + sexe seuls,régression log.,0.6203321798231418,0.4956517373542113,0.7552561886720828,0.01,8
+B,portage de S. aureus,parasite + âge + sexe,régression log.,0.5976439201561461,0.5006603759574251,0.7217980375303075,0.06,8

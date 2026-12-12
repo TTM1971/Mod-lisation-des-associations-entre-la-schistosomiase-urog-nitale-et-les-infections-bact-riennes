@@ -1,0 +1,7 @@
+k,cible,AUC du vote des voisins
+5,infection bactérienne,0.6109
+5,portage de S. aureus,0.6186
+10,infection bactérienne,0.6352
+10,portage de S. aureus,0.5456
+30,infection bactérienne,0.671
+30,portage de S. aureus,0.5696

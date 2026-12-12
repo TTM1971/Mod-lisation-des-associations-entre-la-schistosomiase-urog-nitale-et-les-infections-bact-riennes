@@ -1,0 +1,7 @@
+population,facteur,coefficient,OR ajusté,IC bas,IC haut,p,n
+parasités (plan de travail),âge (par année),0.1731,1.189,1.058,1.336,0.0036124656424605323,210
+parasités (plan de travail),garçon (réf. : fille),-1.5362,0.215,0.117,0.397,8.957966148013051e-07,210
+parasités (plan de travail),"charge, +1 unité de log2(1+œufs)",-0.1149,0.891,0.74,1.074,0.22593377840610096,210
+tous les enfants,âge (par année),0.1401,1.15,1.046,1.265,0.0038462941295664696,323
+tous les enfants,garçon (réf. : fille),-1.4404,0.237,0.147,0.382,3.541380257659602e-09,323
+tous les enfants,S. haematobium positif,-0.0765,0.926,0.527,1.628,0.7903705261355514,323

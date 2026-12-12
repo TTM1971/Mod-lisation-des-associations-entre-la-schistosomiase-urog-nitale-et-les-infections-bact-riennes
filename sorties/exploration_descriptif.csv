@@ -1,0 +1,11 @@
+variable,n renseigné,manquants,moyenne,écart-type,minimum,médiane,maximum,unité,positifs,sur,part (%)
+âge,323.0,1.0,9.72,2.51,5.0,10.0,16.0,années,,,
+densité parasitaire,283.0,41.0,37.37,54.54,0.0,23.0,363.0,œufs,,,
+"densité, log2(1+œufs)",283.0,41.0,3.64,2.56,0.0,4.584962500721156,8.507794640198696,log2,,,
+nombre d'espèces isolées,324.0,0.0,0.52,0.57,0.0,0.0,2.0,espèces,,,
+sexe masculin,,,,,,,,,181.0,324.0,55.9
+S. haematobium positif,,,,,,,,,250.0,324.0,77.2
+culture bactérienne positive,,,,,,,,,157.0,324.0,48.5
+"culture positive, parmi les parasités",,,,,,,,,118.0,250.0,47.2
+"culture positive, parmi les non parasités",,,,,,,,,39.0,74.0,52.7
+levure isolée,,,,,,,,,5.0,324.0,1.5

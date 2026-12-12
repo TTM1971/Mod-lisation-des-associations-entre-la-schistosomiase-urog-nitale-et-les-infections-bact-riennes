@@ -1,0 +1,1747 @@
+Exécution du pipeline — 2026-12-09 10:58:50
+Identifiant   : 20261209T105850-ab20de
+Source brute  : C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\donnees\brut\data.xlsx
+Source propre : C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\donnees\propre\data_nettoye.xlsx
+Sorties       : C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\sorties
+
+--- etape0_nettoyage.py [en cours] démarré à 10:58:50
+Étape 8 : 16 enfants retirés {'desaccord_SA': 6, 'desaccord_SS': 2, 'antibiogramme_sans_germe': 11, 'NOV_hors_saprophyticus': 0}
+  codes : B21, B38, B45, B66, B69, C18, CA281, CA294, CA297, CA310, CA333, CA338, CB251, M23, M28, SA54
+Étape 9 : SA_* vidées pour 4 enfants (C89, CA339, M71, SA88)
+324 enfants, 39 colonnes, 1 seule feuille de données.
+  groupes : 10 — {'M': 54, 'SB': 41, 'CA': 37, 'CB': 37, 'SA': 34, 'B': 33, 'C': 32, 'A': 28, 'E': 18, 'SAX': 10}
+  cultures bactériennes positives : 157
+  antibiogrammes S. aureus lus      : 91
+  antibiogrammes S. saprophyticus   : 30   (avant correctif : 125)
+  contrôle : antibiogramme sans germe = 0 (doit être 0)
+
+Écrit : data_nettoye.xlsx (Donnees + Journal), data_nettoye.csv, journal_nettoyage.csv, controle_novobiocine.csv
+--- etape0_nettoyage.py [ok] 9 s
+
+--- e1_exploration.py [en cours] démarré à 10:58:59
+
+==============================================================================
+1. LES TROIS POPULATIONS D'ANALYSE
+==============================================================================
+                                   population  effectif                                               usage
+          tous les enfants du fichier nettoyé       324                  description générale, associations
+                    positifs à S. haematobium       250                       comparaisons épidémiologiques
+positifs avec âge, sexe et densité renseignés       210 tâche de classification du plan, graphe de patients
+
+  Ces effectifs portent sur le fichier NETTOYÉ. Le rapport de progression
+  décrivait 342 / 265 / 226 sur le fichier d'origine : l'audit a retiré
+  dix-huit enregistrements contradictoires, dont seize appartenaient à la
+  troisième population. Les deux séries ne sont pas comparables.
+
+==============================================================================
+2. DESCRIPTIF DES VARIABLES INDIVIDUELLES
+==============================================================================
+                variable  n renseigné  manquants  moyenne  écart-type  minimum   médiane    maximum   unité
+                     âge          323          1     9.72        2.51      5.0 10.000000  16.000000  années
+     densité parasitaire          283         41    37.37       54.54      0.0 23.000000 363.000000    œufs
+   densité, log2(1+œufs)          283         41     3.64        2.56      0.0  4.584963   8.507795    log2
+nombre d'espèces isolées          324          0     0.52        0.57      0.0  0.000000   2.000000 espèces
+
+                                 variable  positifs  sur  part (%)
+                            sexe masculin       181  324      55.9
+                   S. haematobium positif       250  324      77.2
+             culture bactérienne positive       157  324      48.5
+    culture positive, parmi les parasités       118  250      47.2
+culture positive, parmi les non parasités        39   74      52.7
+                            levure isolée         5  324       1.5
+
+  Culture positive : 47.2 % chez les parasités contre 52.7 % chez les non parasités.
+  Test exact de Fisher sur ce tableau 2x2 : p = 0.429 (odds ratio brut 0.802).
+  C'est la première apparition du résultat négatif, avant tout modèle.
+
+==============================================================================
+3. ESPÈCES BACTÉRIENNES ISOLÉES
+==============================================================================
+                      espèce  enfants porteurs  part (%)
+       Staphylococcus aureus                91      28.1
+Staphylococcus saprophyticus                30       9.3
+  Staphylococcus epidermidis                12       3.7
+             Pseudomonas spp                 6       1.9
+                Hafnia alvei                 5       1.5
+             Micrococcus spp                 5       1.5
+                Serratia spp                 4       1.2
+               Aeromonas spp                 3       0.9
+                 Pantoea spp                 3       0.9
+            Escherichia coli                 2       0.6
+            Enterobacter spp                 2       0.6
+           Streptococcus spp                 2       0.6
+             Providencia spp                 1       0.3
+                 Proteus spp                 1       0.3
+              Klebsiella spp                 1       0.3
+               Acinetobacter                 1       0.3
+
+  16 espèces sur 16 sont effectivement isolées.
+  Les trois plus fréquentes concentrent 79 % des isolements.
+
+==============================================================================
+4. ANTIBIOGRAMMES : CE QUI EST TESTÉ ET CE QUI RÉSISTE
+==============================================================================
+disque           espèce antibiotique  lectures  S  I  R  part résistante (%)
+ SA_AK        S. aureus           AK        91 88  0  3                  3.3
+SA_RIF        S. aureus          RIF        91 84  0  7                  7.7
+  SA_F        S. aureus            F        90 81  0  9                 10.0
+SA_PRL        S. aureus          PRL        91 19  0 72                 79.1
+ SA_OX        S. aureus           OX        91 36  0 55                 60.4
+ SS_AK S. saprophyticus           AK        30 27  0  3                 10.0
+SS_RIF S. saprophyticus          RIF        30 23  0  7                 23.3
+SS_NOV S. saprophyticus          NOV        30  1  0 29                 96.7
+  SS_F S. saprophyticus            F        30 28  0  2                  6.7
+SS_PRL S. saprophyticus          PRL        30  7  0 23                 76.7
+ SS_OX S. saprophyticus           OX        30  7  0 23                 76.7
+
+  La novobiocine (SS_NOV) n'est pas un traitement : c'est le test qui identifie
+  S. saprophyticus, intrinsèquement résistant. Une résistance quasi totale y est
+  donc attendue, et sert de contrôle de cohérence du fichier.
+
+==============================================================================
+5. VALEURS MANQUANTES : OÙ, ET DÉPENDENT-ELLES DE QUELQUE CHOSE ?
+==============================================================================
+           variable  manquants  part (%)
+                âge          1       0.3
+               sexe          1       0.3
+densité parasitaire         41      12.7
+culture bactérienne          0       0.0
+
+  Parmi les 250 enfants parasités, 40 n'ont aucune mesure de densité.
+  Leur répartition par groupe :
+      M      35  (88 % des densités manquantes)
+      E       3  (8 % des densités manquantes)
+      CA      1  (2 % des densités manquantes)
+      B       1  (2 % des densités manquantes)
+
+  Test du khi-deux, densité manquante contre groupe : chi2 = 217.8, ddl = 9, p = 5.97e-42
+  La valeur manquante n'est donc PAS aléatoire : elle se concentre dans
+  certains groupes. Ce n'est pas un détail de nettoyage — c'est ce qui
+  exclut de fait ces groupes de la population de modélisation, et qui
+  limite la généralisation de tout modèle entraîné dessus.
+
+==============================================================================
+6. RÉPARTITION PAR GROUPE
+==============================================================================
+        enfants  parasités  culture positive  densité renseignée  part parasités (%)  part culture + (%)
+Groupe                                                                                                  
+M            54         35                35                   0                64.8                64.8
+SB           41         32                15                  32                78.0                36.6
+CA           37         26                25                  25                70.3                67.6
+CB           37         34                20                  34                91.9                54.1
+SA           34         28                10                  28                82.4                29.4
+B            33         26                 8                  25                78.8                24.2
+C            32         25                29                  25                78.1                90.6
+A            28         20                 4                  20                71.4                14.3
+E            18         15                 9                  12                83.3                50.0
+SAX          10          9                 2                   9                90.0                20.0
+
+  10 groupes, de 10 à 54 enfants.
+  L'écart entre groupes sur la part de cultures positives (14 % à 91 %) justifie
+  de valider par groupe exclu plutôt que par tirage aléatoire : un modèle
+  évalué sur des enfants du même groupe que son entraînement serait flatté.
+
+Écrit : exploration_populations.csv, exploration_descriptif.csv, exploration_especes.csv, exploration_antibiogrammes.csv, exploration_manquants.csv, exploration_par_groupe.csv, exploration_distributions.png, exploration_manquants.png
+--- e1_exploration.py [ok] 26 s
+
+--- e2_facteurs_ajustes.py [en cours] démarré à 10:59:24
+
+==============================================================================
+1. CHEZ LES ENFANTS PARASITÉS — la question du plan de travail
+==============================================================================
+n = 210 enfants parasités ; 94 cultures positives (44.8 %)
+
+                         facteur  coefficient  OR ajusté  IC bas  IC haut     p
+                 âge (par année)        0.173      1.189   1.058    1.336 0.004
+           garçon (réf. : fille)       -1.536      0.215   0.117    0.397 0.000
+charge, +1 unité de log2(1+œufs)       -0.115      0.891   0.740    1.074 0.226
+
+==============================================================================
+2. SUR TOUS LES ENFANTS — le statut parasitaire comme facteur
+==============================================================================
+n = 323 enfants ; 157 cultures positives (48.6 %)
+
+               facteur  coefficient  OR ajusté  IC bas  IC haut     p
+       âge (par année)        0.140      1.150   1.046    1.265 0.004
+ garçon (réf. : fille)       -1.440      0.237   0.147    0.382 0.000
+S. haematobium positif       -0.076      0.926   0.527    1.628 0.790
+
+  Après ajustement sur l'âge et le sexe, le rapport de cotes de la
+  schistosomiase vaut 0.93 [0.53 ; 1.63] avec p = 0.79.
+  L'intervalle contient 1 : aucune association n'est détectée. L'ajustement
+  ne révèle donc pas un lien que le rapport de prévalence brut aurait masqué.
+
+==============================================================================
+3. LES TROIS INTERACTIONS PRÉVUES AU PLAN
+==============================================================================
+Chaque interaction est ajoutée seule au modèle de la section 1, et comparée
+au modèle sans elle par un test du rapport de vraisemblance.
+
+  âge × sexe       coefficient +0.0408   LR = 0.102   p = 0.750   -> non détectée
+  âge × charge     coefficient +0.0058   LR = 0.026   p = 0.872   -> non détectée
+  sexe × charge    coefficient -0.2350   LR = 1.410   p = 0.235   -> non détectée
+
+  Aucune interaction détectée : l'effet de l'âge ne dépend pas du sexe, et
+  la charge parasitaire n'agit pas différemment selon l'âge ou le sexe. Le
+  modèle additif de la section 1 suffit donc à décrire ces données.
+
+Écrit : facteurs_ajustes.csv, interactions.csv
+--- e2_facteurs_ajustes.py [ok] 9 s
+
+--- e3_graphe_patients.py [en cours] démarré à 10:59:33
+210 enfants parasités avec âge, sexe et densité renseignés.
+
+==============================================================================
+1. STRUCTURE DU GRAPHE (k = 5, symétrisation par union)
+==============================================================================
+                                      mesure   valeur
+                                       nœuds      210
+                        arêtes non orientées      662
+                                 degré moyen    6.305
+                        composantes connexes        2
+                      taille des composantes 128 / 82
+                            clustering moyen    0.586
+arêtes reliant deux enfants de même sexe (%)    100.0
+
+  Le graphe se sépare en 2 composantes et 100 % des arêtes relient des enfants de même
+  sexe. Ce n'est pas une découverte épidémiologique : le sexe est binaire,
+  et une fois centré-réduit il crée entre filles et garçons une distance
+  supérieure à tout écart d'âge ou de charge. Le graphe encode donc d'abord
+  une variable que les modèles classiques utilisaient déjà.
+
+==============================================================================
+2. HOMOPHILIE APPARENTE CONTRE INFORMATION NOUVELLE
+==============================================================================
+99 permutations par test.
+
+  infection bactérienne    h = 0.0954   p général = 0.0400   p intra-sexe = 0.7000
+  portage de S. aureus     h = 0.0556   p général = 0.0800   p intra-sexe = 0.3500
+
+  La permutation générale compare le graphe à un hasard sans contrainte ;
+  la permutation intra-sexe le compare à un hasard qui PRÉSERVE la structure
+  par sexe. C'est la seconde qui dit si le graphe apporte autre chose.
+
+==============================================================================
+3. VOTE DES VOISINS — ce que contient le voisinage, avant tout GNN
+==============================================================================
+Chaque enfant reçoit la moyenne des étiquettes de ses voisins. Aucune
+étiquette propre n'est utilisée : c'est une sonde, pas un modèle.
+
+  k =  5   infection bactérienne    AUC = 0.611
+  k =  5   portage de S. aureus     AUC = 0.619
+  k = 10   infection bactérienne    AUC = 0.635
+  k = 10   portage de S. aureus     AUC = 0.546
+  k = 30   infection bactérienne    AUC = 0.671
+  k = 30   portage de S. aureus     AUC = 0.570
+
+==============================================================================
+4. SENSIBILITÉ À k
+==============================================================================
+ k  arêtes  composantes  arêtes intra-sexe (%)  homophilie corrigée
+ 3     396            5                  100.0               0.0967
+ 5     662            2                  100.0               0.0954
+10    1313            2                  100.0               0.1031
+20    2653            2                  100.0               0.1055
+30    3982            1                   99.8               0.1153
+
+  L'homophilie varie entre 0.095 et 0.115 sur cette plage : les conclusions ne
+  tiennent pas au choix de k. La valeur k = 5 a été fixée AVANT l'examen
+  des résultats, pour éviter un choix opportuniste.
+
+==============================================================================
+5. CONTRÔLES CONTRE LA FUITE D'INFORMATION
+==============================================================================
+                                         contrôle résultat
+      le graphe est construit sans les étiquettes   réussi
+  modifier les étiquettes ne change pas le graphe   réussi
+aucune auto-connexion dans la matrice d'adjacence   réussi
+                   matrice d'adjacence symétrique   réussi
+
+Écrit : graphe_patients_structure.csv, graphe_patients_homophilie.csv, graphe_patients_vote.csv, graphe_patients_sensibilite_k.csv, graphe_patients_controles.csv, graphe_patients.png
+--- e3_graphe_patients.py [ok] 11 s
+
+--- h1_experience_initiale.py [en cours] démarré à 10:59:44
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 5/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 10/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 15/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 20/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 25/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 30/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 35/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 40/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 45/50 plis
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (750) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Expérience historique reconstruite : 50/50 plis
+Résultats historiques RECONSTRUITS : 15 configurations {'n_brut': 342, 'n_positifs_brut': 265, 'n_analytiques': 226, 'n_bacteries_positives': 101, 'protocole': 'reconstruction explicite, pas reproduction certifiée des notebooks historiques', 'cible': 'culture bactérienne positive dérivée des 16 espèces, Candida exclu', 'splits': '5 plis x 10 repetitions', 'epochs_GNN': 70, 'graphe': 'knn k=5 union, transductif sans étiquettes de test', 'controle': 'modèle sans arêtes / mêmes partitions'}
+--- h1_experience_initiale.py [ok] 525 s
+
+--- a1_associations_mesurees.py [en cours] démarré à 11:08:29
+==============================================================================
+ASSOCIATIONS MESURÉES — fichier nettoyé, 324 enfants
+==============================================================================
+
+1. Schistosomiase ↔ culture bactérienne
+   parasités 47.2 %  |  non parasités 52.7 %
+   PR = 0.90  p = 0.429  (n = 324)
+
+2. Charge lourde (≥ 50 œufs) ↔ culture bactérienne, parmi les parasités
+   charge lourde 40.8 %  |  charge légère 46.8 %
+   PR = 0.87  p = 0.464  (n = 210)
+   en continu : rho = -0.075, p = 0.280
+
+3. Schistosomiase ↔ S. aureus
+   parasités 27.6 %  |  non parasités 29.7 %
+   PR = 0.93  p = 0.769  (n = 324)
+
+4. Charge parasitaire ↔ nombre de résistances
+   rho = -0.032, p = 0.781  (n = 77)
+
+5. Groupe scolaire ↔ profils bactériens
+   groupe × Culture bactérienne positive   V = 0.451  p = 0.0000
+   groupe × Portage de S. aureus           V = 0.490  p = 0.0000
+   profils identiques : 24.1 % intra-groupe contre 13.2 % inter-groupe, p = 2.4e-20
+
+6. [témoin] Sexe masculin ↔ culture bactérienne
+   garçons 33.7 %  |  filles 67.1 %  PR = 0.50  p = 2.3e-09
+
+==============================================================================
+                           de                             vers                mesure  valeur     p  q (BH)  significatif   n
+               Schistosomiase     Culture bactérienne positive rapport de prévalence   0.896 0.429   0.597         False 324
+    Charge parasitaire lourde     Culture bactérienne positive rapport de prévalence   0.873 0.464   0.597         False 210
+Charge parasitaire (continue)     Culture bactérienne positive       rho de Spearman  -0.075 0.280   0.504         False 210
+               Schistosomiase             Portage de S. aureus rapport de prévalence   0.928 0.769   0.781         False 324
+Charge parasitaire (continue)            Nombre de résistances       rho de Spearman  -0.032 0.781   0.781         False  77
+              Groupe scolaire     Culture bactérienne positive           V de Cramér   0.451 0.000   0.000          True 324
+              Groupe scolaire             Portage de S. aureus           V de Cramér   0.490 0.000   0.000          True 324
+              Groupe scolaire Profil d'antibiogramme identique  écart de concordance   0.109 0.000   0.000          True 121
+                Sexe masculin     Culture bactérienne positive rapport de prévalence   0.502 0.000   0.000          True 324
+
+Écrit : associations_mesurees.csv, graphe_associations.png
+--- a1_associations_mesurees.py [ok] 8 s
+
+--- a2_graphe_biologique.py [en cours] démarré à 11:08:37
+397 nœuds, 1470 arêtes
+
+NŒUDS PAR TYPE
+type
+enfant            324
+espèce             16
+caractère          12
+groupe             10
+antibiotique        6
+classe              6
+cible               5
+processus           5
+mécanisme           4
+mécanisme hôte      4
+levure              2
+statut              2
+parasite            1
+
+ARÊTES PAR STATUT
+statut
+observé      1382
+supposé        86
+hypothèse       2
+
+ARÊTES PAR RELATION ET STATUT
+statut     relation                                          
+observé    scolarisé dans                                        324
+           souche sensible à (Staphylococcus aureus)             308
+           porte                                                 174
+           souche résistante à (Staphylococcus aureus)           146
+           infecté par — charge légère (< 50)                    139
+           souche sensible à (Staphylococcus saprophyticus)       93
+           souche résistante à (Staphylococcus saprophyticus)     87
+           infecté par — charge lourde (≥ 50 œufs/10 mL)          71
+supposé    possède                                                50
+observé    infecté par — charge non comptée                       40
+supposé    a le statut                                             9
+           appartient à la classe                                  6
+           intervient dans                                         6
+           attaque                                                 6
+           neutralise                                              5
+hypothèse  favoriserait                                            2
+supposé    dépose                                                  1
+           compromet                                               1
+
+LA CHAÎNE PARASITE → BACTÉRIE
+       S. haematobium                                 --dépose        --> œufs dans la paroi vésicale          [supposé]
+       œufs dans la paroi vésicale                    --réprime       --> uroplakines et jonctions serrées r   [supposé]
+       uroplakines et jonctions serrées réprimées     --compromet     --> barrière urothéliale fragilisée      [supposé]
+       S. haematobium                                 --provoque      --> hématurie                            [supposé]
+  [!!] barrière urothéliale fragilisée                --favoriserait  --> colonisation bactérienne             [hypothèse]
+  [!!] hématurie                                      --favoriserait  --> colonisation bactérienne             [hypothèse]
+
+Écrit : graphe_bio_aretes.csv, graphe_bio_noeuds.csv, graphe_biologique.png
+--- a2_graphe_biologique.py [ok] 9 s
+
+--- a3_trois_questions.py [en cours] démarré à 11:08:46
+324 enfants | 8 variables bactériennes : S. aureus, S. epidermidis, S. saprophyticus, SA_PRL résistant, SA_OX résistant, SS_NOV résistant, SS_PRL résistant, SS_OX résistant
+
+==================================================================================
+A. PRÉDIRE LA SCHISTOSOMIASE À PARTIR DES VARIABLES BACTÉRIENNES
+==================================================================================
+
+  cible : schistosomiase (positive/négative)   (250/324 positifs)
+   régression log.    AUC = 0.593  IC95 [0.510 – 0.679]  p = 0.040  (10 plis)  <<<
+   forêt aléatoire    AUC = 0.558  IC95 [0.500 – 0.607]  p = 0.130  (10 plis)
+   régression log.    AUC = 0.554  IC95 [0.447 – 0.668]  p = 0.250  (10 plis)
+
+  cible : charge lourde, parmi les parasités   (71/210 positifs)
+   régression log.    AUC = 0.410  IC95 [0.331 – 0.485]  p = 0.990  (9 plis)
+   forêt aléatoire    AUC = 0.393  IC95 [0.303 – 0.481]  p = 0.990  (9 plis)
+   régression log.    AUC = 0.406  IC95 [0.293 – 0.518]  p = 0.960  (9 plis)
+
+==================================================================================
+B. PRÉDIRE LE PORTAGE BACTÉRIEN À PARTIR DU STATUT PARASITAIRE
+==================================================================================
+
+  cible : culture bactérienne positive   (157/324 positifs)
+   régression log.    AUC = 0.499  IC95 [0.401 – 0.591]  p = 0.520  (10 plis)
+   régression log.    AUC = 0.651  IC95 [0.538 – 0.744]  p = 0.010  (10 plis)  <<<
+   régression log.    AUC = 0.646  IC95 [0.557 – 0.727]  p = 0.010  (10 plis)  <<<
+
+  cible : portage de S. aureus   (91/324 positifs)
+   régression log.    AUC = 0.464  IC95 [0.397 – 0.520]  p = 0.730  (8 plis)
+   régression log.    AUC = 0.620  IC95 [0.496 – 0.755]  p = 0.010  (8 plis)  <<<
+   régression log.    AUC = 0.598  IC95 [0.501 – 0.722]  p = 0.060  (8 plis)
+
+==================================================================================
+C. ARÊTES INCIDENTES À LA SCHISTOSOMIASE DANS LE GRAPHE APPRIS
+==================================================================================
+
+  arêtes de « S. haematobium » vers chaque variable bactérienne :
+     S. aureus              corr. simple -0.020 | corr. partielle +0.004 | p (Fisher) 0.769
+     S. epidermidis         corr. simple -0.088 | corr. partielle -0.053 | p (Fisher) 0.154
+     S. saprophyticus       corr. simple +0.072 | corr. partielle +0.000 | p (Fisher) 0.255
+     SA_PRL résistant       corr. simple -0.028 | corr. partielle +0.000 | p (Fisher) 0.635
+     SA_OX résistant        corr. simple -0.067 | corr. partielle -0.025 | p (Fisher) 0.223
+     SS_NOV résistant       corr. simple +0.093 | corr. partielle +0.012 | p (Fisher) 0.108
+     SS_PRL résistant       corr. simple +0.065 | corr. partielle +0.000 | p (Fisher) 0.311
+     SS_OX résistant        corr. simple +0.093 | corr. partielle +0.015 | p (Fisher) 0.122
+
+  arêtes de « charge lourde » vers chaque variable bactérienne :
+     S. aureus              corr. simple -0.049 | corr. partielle -0.000 | p (Fisher) 0.456
+     S. epidermidis         corr. simple -0.025 | corr. partielle -0.000 | p (Fisher) 1.000
+     S. saprophyticus       corr. simple +0.037 | corr. partielle +0.000 | p (Fisher) 0.493
+     SA_PRL résistant       corr. simple -0.050 | corr. partielle -0.000 | p (Fisher) 0.422
+     SA_OX résistant        corr. simple -0.081 | corr. partielle -0.035 | p (Fisher) 0.209
+     SS_NOV résistant       corr. simple +0.043 | corr. partielle +0.000 | p (Fisher) 0.480
+     SS_PRL résistant       corr. simple +0.028 | corr. partielle +0.000 | p (Fisher) 0.605
+     SS_OX résistant        corr. simple +0.057 | corr. partielle +0.004 | p (Fisher) 0.302
+
+  arêtes retenues au seuil |corrélation partielle| ≥ 0.05 : 1 sur 16
+        source          cible  corrélation partielle  q (BH)
+S. haematobium S. epidermidis                 -0.053   0.621
+  arêtes significatives après correction (q < 0,05) : 0
+
+  à titre de comparaison, la plus forte arête du graphe entier : S. saprophyticus — SS_NOV résistant = +0.756
+
+==================================================================================
+SYNTHÈSE
+==================================================================================
+question                              cible                         entrées          modèle   AUC  p (permutation)
+       A schistosomiase (positive/négative)   variables bactériennes seules régression log. 0.593             0.04
+       A schistosomiase (positive/négative)   variables bactériennes seules forêt aléatoire 0.558             0.13
+       A schistosomiase (positive/négative)          bactéries + âge + sexe régression log. 0.554             0.25
+       A charge lourde, parmi les parasités   variables bactériennes seules régression log. 0.410             0.99
+       A charge lourde, parmi les parasités   variables bactériennes seules forêt aléatoire 0.393             0.99
+       A charge lourde, parmi les parasités          bactéries + âge + sexe régression log. 0.406             0.96
+       B       culture bactérienne positive parasite seul (statut + charge) régression log. 0.499             0.52
+       B       culture bactérienne positive                âge + sexe seuls régression log. 0.651             0.01
+       B       culture bactérienne positive           parasite + âge + sexe régression log. 0.646             0.01
+       B               portage de S. aureus parasite seul (statut + charge) régression log. 0.464             0.73
+       B               portage de S. aureus                âge + sexe seuls régression log. 0.620             0.01
+       B               portage de S. aureus           parasite + âge + sexe régression log. 0.598             0.06
+
+résultats significatifs : 4 sur 12
+
+Écrit : trois_questions.csv, aretes_schisto_bacteries.csv, aretes_toutes.csv, trois_questions.png
+--- a3_trois_questions.py [ok] 2038 s
+
+--- a4_graphe_affections.py [en cours] démarré à 11:42:44
+324 enfants, 10 affections retenues (au moins 10 porteurs)
+
+   S. aureus                            91 enfants ( 28.1 %)
+   S. epidermidis                       12 enfants (  3.7 %)
+   S. saprophyticus                     30 enfants (  9.3 %)
+   SA_PRL résistant                     72 enfants ( 22.2 %)
+   SA_OX résistant                      55 enfants ( 17.0 %)
+   SS_NOV résistant                     29 enfants (  9.0 %)
+   SS_PRL résistant                     23 enfants (  7.1 %)
+   SS_OX résistant                      23 enfants (  7.1 %)
+   S. haematobium                      250 enfants ( 77.2 %)
+   charge lourde (≥ 50 œufs)            71 enfants ( 21.9 %)
+
+================================================================================
+PRÉDICTION D'UNE AFFECTION MASQUÉE À PARTIR DE 5 AFFECTIONS OBSERVÉES
+validation par groupe scolaire laissé de côté, 10 plis
+================================================================================
+                             Modèle  AUC moyenne  écart-type   min   max  plis
+ GCN — graphe corrélation partielle        0.782       0.103 0.572 0.918    10
+Régression logistique (sans graphe)        0.774       0.112 0.500 0.895    10
+         GCN — graphe co-occurrence        0.726       0.155 0.367 0.920    10
+      GCN — graphe seuil sur le phi        0.697       0.113 0.468 0.864    10
+     Prévalence seule (sans graphe)        0.500       0.000 0.500 0.500    10
+
+Densité des graphes appris :
+   co-occurrence            0.578
+   seuil sur le phi         0.549
+   corrélation partielle    0.222
+
+Meilleure référence sans graphe : Régression logistique (sans graphe) (0.774)
+   GCN — graphe corrélation partielle     Δ = +0.009   p = 0.763
+   GCN — graphe co-occurrence             Δ = -0.048   p = 0.321
+   GCN — graphe seuil sur le phi          Δ = -0.077   p = 0.099
+
+(85 s)  Écrit : graphe_affections_resultats_corrige.csv, densite_graphes.csv, graphe_affections.png
+--- a4_graphe_affections.py [ok] 96 s
+
+--- a5_ablation_aretes.py [en cours] démarré à 11:44:20
+324 enfants, 10 affections | parasite : ['S. haematobium', 'charge lourde']
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 1/10 : graphe complet 0.800  sans arêtes schist 0.788  témoin  0.800  aucune arête (born 0.500  régression logisti 0.811
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 2/10 : graphe complet 0.762  sans arêtes schist 0.758  témoin  0.763  aucune arête (born 0.500  régression logisti 0.815
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 3/10 : graphe complet 0.717  sans arêtes schist 0.721  témoin  0.707  aucune arête (born 0.500  régression logisti 0.739
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 4/10 : graphe complet 0.652  sans arêtes schist 0.650  témoin  0.653  aucune arête (born 0.500  régression logisti 0.668
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 5/10 : graphe complet 0.746  sans arêtes schist 0.745  témoin  0.738  aucune arête (born 0.500  régression logisti 0.734
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 6/10 : graphe complet 0.777  sans arêtes schist 0.772  témoin  0.782  aucune arête (born 0.500  régression logisti 0.782
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 7/10 : graphe complet 0.732  sans arêtes schist 0.726  témoin  0.731  aucune arête (born 0.499  régression logisti 0.734
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 8/10 : graphe complet 0.704  sans arêtes schist 0.711  témoin  0.710  aucune arête (born 0.500  régression logisti 0.720
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 9/10 : graphe complet 0.723  sans arêtes schist 0.719  témoin  0.724  aucune arête (born 0.500  régression logisti 0.728
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+C:\Users\TRESOR MEGANE\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:190: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+  tirage 10/10 : graphe complet 0.775  sans arêtes schist 0.783  témoin  0.784  aucune arête (born 0.500  régression logisti 0.782
+
+======================================================================================
+EXPÉRIENCE 4 — stabilité sur 10 tirages, toutes affections confondues
+======================================================================================
+                                                  Graphe  AUC moyenne  écart-type   min   max  tirages
+                     régression logistique (sans graphe)        0.751       0.045 0.668 0.815       10
+témoin : autant d'arêtes bactériennes retirées au hasard        0.739       0.044 0.653 0.800       10
+                                          graphe complet        0.739       0.043 0.652 0.800       10
+                         sans arêtes schisto ↔ bactéries        0.737       0.041 0.650 0.788       10
+                          aucune arête (borne mécanique)        0.500       0.000 0.499 0.500       10
+
+======================================================================================
+Les mêmes modèles, mais évalués SUR LES SEULES AFFECTIONS PARASITAIRES
+======================================================================================
+                                                  Graphe  AUC moyenne  écart-type   min   max  tirages
+                                          graphe complet        0.612       0.047 0.526 0.660       10
+témoin : autant d'arêtes bactériennes retirées au hasard        0.610       0.049 0.518 0.658       10
+                         sans arêtes schisto ↔ bactéries        0.604       0.040 0.525 0.653       10
+                     régression logistique (sans graphe)        0.578       0.062 0.454 0.677       10
+                          aucune arête (borne mécanique)        0.500       0.001 0.496 0.500       10
+
+======================================================================================
+EXPÉRIENCE 2 — effet du retrait des arêtes schisto ↔ bactéries
+======================================================================================
+  (1) stabilité  : t apparié sur les tirages — NE mesure PAS la généralisation
+  (3) généralis. : t apparié corrigé de Nadeau–Bengio sur les plis
+  n_test moyen = 32 ; n_entraînement moyen = 292
+
+  sans arêtes schisto ↔ bactéries                      Δ = -0.0015
+                                                          écart-type : tirages 0.0413 | plis 0.1253
+                                                          p stabilité 0.478  |  p généralisation 0.814
+  témoin : autant d'arêtes bactériennes retirées au hasard Δ = +0.0002
+                                                          écart-type : tirages 0.0444 | plis 0.1262
+                                                          p stabilité 0.920  |  p généralisation 0.959
+  aucune arête (borne mécanique)                       Δ = -0.2390
+                                                          écart-type : tirages 0.0003 | plis 0.0011
+                                                          p stabilité 0.000  |  p généralisation 0.000
+  régression logistique (sans graphe)                  Δ = +0.0123
+                                                          écart-type : tirages 0.0454 | plis 0.1168
+                                                          p stabilité 0.050  |  p généralisation 0.655
+
+Arêtes schisto↔bactéries retirées : 0.3 en moyenne par pli (min 0, max 1)
+
+(1164 s)  Écrit : exp2_exp4_global.csv, exp2_exp4_parasitaire.csv, exp2_tests.csv, aretes_schisto_par_pli.csv, exp2_exp4.png
+--- a5_ablation_aretes.py [ok] 1174 s
+
+--- e4_pr_ajuste_groupes.py [en cours] démarré à 12:03:54
+                                    facteur  PR ajusté  IC 95% bas  IC 95% haut        p   n  groupes                                    méthode                                               statut
+Schistosomiase positive (ajustée âge, sexe)   0.966397    0.759073     1.230348 0.781453 323       10 Poisson modifié, variance sandwich groupée exploratoire : faible nombre de groupes indépendants
+                             Âge (+1 année)   1.069946    1.009963     1.133491 0.021633 323       10 Poisson modifié, variance sandwich groupée exploratoire : faible nombre de groupes indépendants
+               Sexe masculin (réf. féminin)   0.498668    0.350287     0.709903 0.000113 323       10 Poisson modifié, variance sandwich groupée exploratoire : faible nombre de groupes indépendants
+Analyse ajustée enregistrée (inférence exploratoire).
+--- e4_pr_ajuste_groupes.py [ok] 9 s
+
+--- b3_signature.py [en cours] démarré à 12:04:03
+Vecteur signature : 38 dimensions par enfant, 324 enfants
+  18 espèces, 11 disques d'antibiogramme encodés en S/I/R, âge, sexe
+
+============================================================================
+Diagnostic : infecté vs non infecté   —   n = 324, positifs = 250 (77.2 %)
+============================================================================
+  Régression logistique    AUC = 0.561  IC95 [0.451 – 0.674]  p (permutation) = 0.185   (10 plis)
+  Forêt aléatoire          AUC = 0.584  IC95 [0.458 – 0.713]  p (permutation) = 0.066   (10 plis)
+  Gradient boosting        AUC = 0.538  IC95 [0.437 – 0.646]  p (permutation) = 0.298   (10 plis)
+
+============================================================================
+Stade : charge lourde vs légère   —   n = 210, positifs = 71 (33.8 %)
+============================================================================
+  Régression logistique    AUC = 0.445  IC95 [0.390 – 0.496]  p (permutation) = 0.768   (9 plis)
+  Forêt aléatoire          AUC = 0.323  IC95 [0.254 – 0.380]  p (permutation) = 1.000   (9 plis)
+  Gradient boosting        AUC = 0.485  IC95 [0.389 – 0.582]  p (permutation) = 0.629   (9 plis)
+
+Écrit : signature_nos_donnees.csv
+--- b3_signature.py [ok] 2821 s
+
+--- b3b_signature_externes.py [en cours] démarré à 12:51:04
+
+==============================================================================
+ESPEN Nigeria  —  n = 4162, 5 dimensions, cible : prévalence ≥ 10 % (seuil OMS de traitement de masse)
+==============================================================================
+  Régression logistique    AUC = 0.552  IC95 [0.420 – 0.754]  p = 0.164  (5 plis, 7 s)
+  Forêt aléatoire          AUC = 0.671  IC95 [0.580 – 0.796]  p = 0.016  (5 plis, 270 s)
+  Gradient boosting        AUC = 0.572  IC95 [0.458 – 0.739]  p = 0.033  (5 plis, 156 s)
+
+==============================================================================
+ESPEN districts  —  n = 758, 5 dimensions, cible : prévalence poolée ≥ 10 %
+==============================================================================
+  Régression logistique    AUC = 0.540  IC95 [0.385 – 0.678]  p = 0.377  (5 plis, 3 s)
+  Forêt aléatoire          AUC = 0.735  IC95 [0.675 – 0.788]  p = 0.016  (5 plis, 170 s)
+  Gradient boosting        AUC = 0.684  IC95 [0.640 – 0.725]  p = 0.016  (5 plis, 124 s)
+
+==============================================================================
+Mbita (Kenya)  —  n = 3426, 3 dimensions, cible : S. mansoni positif au Kato-Katz
+==============================================================================
+  Régression logistique    AUC = 0.694  IC95 [0.606 – 0.794]  p = 0.016  (6 plis, 4 s)
+  Forêt aléatoire          AUC = 0.638  IC95 [0.577 – 0.710]  p = 0.016  (6 plis, 287 s)
+  Gradient boosting        AUC = 0.643  IC95 [0.548 – 0.772]  p = 0.016  (6 plis, 168 s)
+
+==============================================================================
+Burkina Faso  —  n = 1222, 12 dimensions, cible : prévalence au-dessus de la médiane
+==============================================================================
+  Régression logistique    AUC = 0.846  IC95 [0.798 – 0.894]  p = 0.016  (6 plis, 5 s)
+  Forêt aléatoire          AUC = 0.876  IC95 [0.843 – 0.909]  p = 0.016  (6 plis, 254 s)
+  Gradient boosting        AUC = 0.862  IC95 [0.828 – 0.888]  p = 0.016  (6 plis, 267 s)
+
+==============================================================================
+DDNTD multi-pays  —  n = 148, 3 dimensions, cible : prévalence ≥ 50 %
+==============================================================================
+  Régression logistique    trop peu de plis
+  Forêt aléatoire          trop peu de plis
+  Gradient boosting        trop peu de plis
+
+==============================================================================
+Nos données  —  n = 323, 3 dimensions, cible : portage de S. aureus
+==============================================================================
+  Régression logistique    AUC = 0.623  IC95 [0.461 – 0.817]  p = 0.066  (5 plis, 3 s)
+  Forêt aléatoire          AUC = 0.584  IC95 [0.484 – 0.736]  p = 0.148  (5 plis, 160 s)
+  Gradient boosting        AUC = 0.561  IC95 [0.429 – 0.705]  p = 0.197  (5 plis, 50 s)
+
+==============================================================================
+MEILLEUR MODÈLE PAR JEU
+==============================================================================
+            Jeu    n  dimensions                Modèle   AUC  IC bas  IC haut  p (permutation)
+  ESPEN Nigeria 4162           5       Forêt aléatoire 0.671   0.580    0.796            0.016
+ESPEN districts  758           5       Forêt aléatoire 0.735   0.675    0.788            0.016
+  Mbita (Kenya) 3426           3 Régression logistique 0.694   0.606    0.794            0.016
+   Burkina Faso 1222          12       Forêt aléatoire 0.876   0.843    0.909            0.016
+    Nos données  323           3 Régression logistique 0.623   0.461    0.817            0.066
+
+Jeux où la signature dépasse le hasard (p < 0,05) : ESPEN Nigeria, ESPEN districts, Mbita (Kenya), Burkina Faso
+--- b3b_signature_externes.py [ok] 1939 s
+
+--- b1_banc_homophilie.py [en cours] démarré à 13:23:23
+
+==========================================================================
+ESPEN Nigeria  —  4162 site d'enquêtes, 38 groupes, cible : prévalence ≥ 10 % (seuil OMS de traitement de masse)
+==========================================================================
+  spatial, 10 plus proches voisins           h = 0.319  p global = 0.001  p intra-groupe = 0.004
+  même groupe                                h = 0.237  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.333  p global = 0.001  p intra-groupe = 0.004
+C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\src\graph_utils.py:59: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  return torch.sparse_coo_tensor(torch.tensor(np.vstack((src, dst)), dtype=torch.long),
+
+  graphe utilisé : spatial, 10 plus proches voisins   (12 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+                  Forêt aléatoire classique        0.631   0.530    0.732
+                              GAT    graphe        0.599   0.516    0.683
+                        GraphSAGE    graphe        0.596   0.498    0.696
+            Régression logistique classique        0.582   0.470    0.696
+Régression + prévalence du groupe classique        0.582   0.469    0.699
+                              GCN    graphe        0.575   0.482    0.663
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN -0.008     -0.127 0.901
+       GraphSAGE  0.014      0.318 0.757
+             GAT  0.017      0.330 0.748
+
+==========================================================================
+ESPEN districts  —  758 district (IU)s, 38 groupes, cible : prévalence poolée ≥ 10 %
+==========================================================================
+  spatial, 10 plus proches voisins           h = 0.379  p global = 0.001  p intra-groupe = 0.004
+  même groupe                                h = 0.317  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.352  p global = 0.001  p intra-groupe = 0.004
+
+  graphe utilisé : spatial, 10 plus proches voisins   (10 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+                              GCN    graphe        0.675   0.547    0.796
+                              GAT    graphe        0.660   0.523    0.782
+                        GraphSAGE    graphe        0.584   0.428    0.729
+                  Forêt aléatoire classique        0.579   0.405    0.745
+            Régression logistique classique        0.539   0.370    0.694
+Régression + prévalence du groupe classique        0.539   0.370    0.693
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN  0.136      1.371 0.204
+       GraphSAGE  0.045      1.089 0.304
+             GAT  0.121      2.321 0.045
+
+==========================================================================
+Mbita (Kenya)  —  3426 enfants, 30 groupes, cible : S. mansoni positif au Kato-Katz
+==========================================================================
+  même groupe                                h = 0.108  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.034  p global = 0.001  p intra-groupe = 0.004
+
+  graphe utilisé : même groupe   (12 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+Régression + prévalence du groupe classique        0.599   0.552    0.639
+            Régression logistique classique        0.598   0.550    0.639
+                  Forêt aléatoire classique        0.542   0.455    0.605
+                              GAT    graphe        0.431   0.381    0.490
+                        GraphSAGE    graphe        0.421   0.374    0.465
+                              GCN    graphe        0.420   0.362    0.476
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN -0.178     -2.863 0.015
+       GraphSAGE -0.177     -3.370 0.006
+             GAT -0.167     -2.750 0.019
+
+==========================================================================
+Burkina Faso  —  1222 village-années, 13 groupes, cible : prévalence au-dessus de la médiane
+==========================================================================
+  spatial, 10 plus proches voisins           h = 0.368  p global = 0.001  p intra-groupe = 0.004
+  même groupe                                h = 0.201  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.397  p global = 0.001  p intra-groupe = 0.004
+
+  graphe utilisé : spatial, 10 plus proches voisins   (12 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+                        GraphSAGE    graphe        0.874   0.836    0.913
+                  Forêt aléatoire classique        0.874   0.837    0.906
+Régression + prévalence du groupe classique        0.861   0.826    0.895
+            Régression logistique classique        0.860   0.823    0.896
+                              GAT    graphe        0.627   0.566    0.682
+                              GCN    graphe        0.598   0.528    0.657
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN -0.262     -4.535 0.001
+       GraphSAGE  0.014      0.458 0.656
+             GAT -0.233     -4.172 0.002
+
+==========================================================================
+DDNTD multi-pays  —  148 site publiés, 11 groupes, cible : prévalence ≥ 50 %
+==========================================================================
+  même groupe                                h = 0.294  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.405  p global = 0.001  p intra-groupe = 0.004
+
+  graphe utilisé : même groupe   (3 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+                  Forêt aléatoire classique        0.830   0.806    0.875
+                        GraphSAGE    graphe        0.642   0.506    0.824
+                              GCN    graphe        0.575   0.513    0.617
+                              GAT    graphe        0.490   0.135    0.824
+            Régression logistique classique        0.360   0.176    0.500
+Régression + prévalence du groupe classique        0.360   0.176    0.500
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN  0.215      1.339 0.312
+       GraphSAGE  0.281      1.145 0.371
+             GAT  0.130      0.372 0.746
+
+==========================================================================
+Nos données  —  323 enfants, 10 groupes, cible : portage de S. aureus
+==========================================================================
+  même groupe                                h = 0.157  p global = 0.001  p intra-groupe = 1.000
+  10 plus proches voisins sur les variables  h = 0.042  p global = 0.028  p intra-groupe = 0.622
+
+  graphe utilisé : même groupe   (8 plis)
+                           Modèle      Type  AUC moyenne  IC bas  IC haut
+Régression + prévalence du groupe classique        0.618   0.500    0.759
+            Régression logistique classique        0.617   0.498    0.744
+                        GraphSAGE    graphe        0.585   0.504    0.669
+                  Forêt aléatoire classique        0.583   0.493    0.695
+                              GAT    graphe        0.525   0.417    0.677
+                              GCN    graphe        0.520   0.452    0.596
+
+  comparaison à la référence prédéfinie (Régression logistique) :
+Modèle de graphe  Δ AUC  t corrigé     p
+             GCN -0.098     -1.529 0.170
+       GraphSAGE -0.033     -0.532 0.611
+             GAT -0.092     -1.027 0.339
+
+Terminé en 2542 s — 3 fichiers dans sorties/
+--- b1_banc_homophilie.py [ok] 2561 s
+
+--- b2_ablation_graphe.py [en cours] démarré à 14:06:05
+
+======================================================================================
+Nos données — n=323, graphe réel : même groupe (arêtes recalculées par pli), 5 plis
+======================================================================================
+C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\src\graph_utils.py:59: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  return torch.sparse_coo_tensor(torch.tensor(np.vstack((src, dst)), dtype=torch.long),
+     Type                            Modèle                     Graphe   AUC  IC bas  IC haut
+   graphe                         GraphSAGE                sans arêtes 0.658   0.486    0.910
+   graphe                         GraphSAGE   appris (k en validation) 0.639   0.527    0.849
+   graphe                               GAT   appris (k en validation) 0.637   0.457    0.867
+   graphe                               GCN permuté (degrés préservés) 0.636   0.478    0.865
+classique             Régression logistique                          — 0.624   0.456    0.829
+classique Régression + prévalence du groupe                          — 0.618   0.452    0.815
+   graphe                               GCN   appris (k en validation) 0.607   0.412    0.825
+   graphe                         GraphSAGE                  aléatoire 0.605   0.449    0.814
+   graphe                               GCN                sans arêtes 0.596   0.423    0.864
+   graphe                               GAT                sans arêtes 0.593   0.422    0.799
+classique                 Gradient boosting                          — 0.591   0.449    0.769
+   graphe                         GraphSAGE permuté (degrés préservés) 0.585   0.431    0.757
+classique                   Forêt aléatoire                          — 0.583   0.452    0.736
+   graphe                               GCN                       réel 0.573   0.372    0.797
+   graphe                               GAT permuté (degrés préservés) 0.570   0.477    0.652
+   graphe                               GAT                       réel 0.544   0.318    0.792
+   graphe                         GraphSAGE                       réel 0.518   0.280    0.783
+   graphe                               GAT                  aléatoire 0.512   0.484    0.545
+   graphe                               GCN                  aléatoire 0.508   0.359    0.673
+
+  ABLATION — graphe réel contre les contrôles, par modèle :
+    GCN        réel − sans arêtes                  Δ = -0.023  p = 0.813
+    GCN        réel − aléatoire                    Δ = +0.065  p = 0.687
+    GCN        réel − permuté (degrés préservés)   Δ = -0.063  p = 0.300
+    GCN        réel − appris (k en validation)     Δ = -0.034  p = 0.613
+    GraphSAGE  réel − sans arêtes                  Δ = -0.139  p = 0.480
+    GraphSAGE  réel − aléatoire                    Δ = -0.086  p = 0.630
+    GraphSAGE  réel − permuté (degrés préservés)   Δ = -0.066  p = 0.567
+    GraphSAGE  réel − appris (k en validation)     Δ = -0.121  p = 0.394
+    GAT        réel − sans arêtes                  Δ = -0.048  p = 0.756
+    GAT        réel − aléatoire                    Δ = +0.033  p = 0.878
+    GAT        réel − permuté (degrés préservés)   Δ = -0.025  p = 0.880
+    GAT        réel − appris (k en validation)     Δ = -0.092  p = 0.557
+
+  Référence prédéfinie : Régression logistique (0.624)
+    GCN        (réel) − Régression logistique              Δ = -0.051  p = 0.393
+    GraphSAGE  (réel) − Régression logistique              Δ = -0.106  p = 0.590
+    GAT        (réel) − Régression logistique              Δ = -0.080  p = 0.634
+  (170 s)
+
+======================================================================================
+ESPEN districts — n=758, graphe réel : spatial (arêtes recalculées par pli), 4 plis
+======================================================================================
+     Type                            Modèle                     Graphe   AUC  IC bas  IC haut
+classique                 Gradient boosting                          — 0.648   0.554    0.743
+   graphe                               GCN                       réel 0.620   0.571    0.669
+   graphe                               GCN permuté (degrés préservés) 0.620   0.598    0.643
+   graphe                               GAT permuté (degrés préservés) 0.606   0.557    0.655
+   graphe                               GAT                  aléatoire 0.597   0.566    0.629
+classique                   Forêt aléatoire                          — 0.581   0.404    0.757
+   graphe                         GraphSAGE permuté (degrés préservés) 0.558   0.444    0.671
+   graphe                         GraphSAGE                sans arêtes 0.531   0.333    0.729
+   graphe                               GCN                  aléatoire 0.508   0.488    0.529
+classique Régression + prévalence du groupe                          — 0.435   0.185    0.686
+classique             Régression logistique                          — 0.430   0.175    0.686
+   graphe                               GAT                sans arêtes 0.414   0.171    0.657
+   graphe                               GAT   appris (k en validation) 0.413   0.198    0.629
+   graphe                         GraphSAGE                  aléatoire 0.406   0.257    0.556
+   graphe                               GCN                sans arêtes 0.354   0.152    0.557
+   graphe                               GAT                       réel 0.308   0.202    0.414
+   graphe                               GCN   appris (k en validation) 0.291   0.211    0.371
+   graphe                         GraphSAGE                       réel 0.268   0.107    0.429
+   graphe                         GraphSAGE   appris (k en validation) 0.241   0.082    0.400
+
+  ABLATION — graphe réel contre les contrôles, par modèle :
+    GCN        réel − sans arêtes                  Δ = +0.266  p = 0.563
+    GCN        réel − aléatoire                    Δ = +0.112  p = 0.428
+    GCN        réel − permuté (degrés préservés)   Δ = +0.000  p = 0.999
+    GCN        réel − appris (k en validation)     Δ = +0.329  p = 0.299
+    GraphSAGE  réel − sans arêtes                  Δ = -0.263  p = 0.116
+    GraphSAGE  réel − aléatoire                    Δ = -0.138  p = 0.788
+    GraphSAGE  réel − permuté (degrés préservés)   Δ = -0.290  p = 0.131
+    GraphSAGE  réel − appris (k en validation)     Δ = +0.027  p = 0.050
+    GAT        réel − sans arêtes                  Δ = -0.106  p = 0.658
+    GAT        réel − aléatoire                    Δ = -0.289  p = 0.206
+    GAT        réel − permuté (degrés préservés)   Δ = -0.298  p = 0.376
+    GAT        réel − appris (k en validation)     Δ = -0.105  p = 0.592
+
+  Référence prédéfinie : Régression logistique (0.430)
+    GCN        (réel) − Régression logistique              Δ = +0.190  p = 0.713
+    GraphSAGE  (réel) − Régression logistique              Δ = -0.162  p = 0.412
+    GAT        (réel) − Régression logistique              Δ = -0.122  p = 0.641
+  (94 s)
+
+======================================================================================
+DDNTD multi-pays — n=148, graphe réel : même groupe (arêtes recalculées par pli), 3 plis
+======================================================================================
+  AUCUN PLI EXPLOITABLE pour DDNTD multi-pays : les 3 plis candidats ont tous moins de 8 observations au test, ou une seule classe. Jeu écarté de l'ablation.
+
+======================================================================================
+Burkina Faso — n=1222, graphe réel : spatial (arêtes recalculées par pli), 4 plis
+======================================================================================
+     Type                            Modèle                     Graphe   AUC  IC bas  IC haut
+   graphe                               GCN   appris (k en validation) 0.910   0.878    0.954
+   graphe                         GraphSAGE   appris (k en validation) 0.895   0.849    0.942
+   graphe                         GraphSAGE                  aléatoire 0.886   0.832    0.940
+   graphe                         GraphSAGE                sans arêtes 0.885   0.817    0.954
+   graphe                         GraphSAGE permuté (degrés préservés) 0.884   0.835    0.933
+   graphe                               GAT   appris (k en validation) 0.882   0.798    0.944
+   graphe                               GCN                sans arêtes 0.880   0.829    0.930
+classique             Régression logistique                          — 0.879   0.813    0.944
+   graphe                         GraphSAGE                       réel 0.878   0.758    0.977
+classique Régression + prévalence du groupe                          — 0.878   0.811    0.945
+   graphe                               GAT                sans arêtes 0.874   0.819    0.937
+classique                   Forêt aléatoire                          — 0.870   0.788    0.940
+classique                 Gradient boosting                          — 0.845   0.737    0.936
+   graphe                               GCN                  aléatoire 0.770   0.730    0.842
+   graphe                               GAT permuté (degrés préservés) 0.730   0.626    0.844
+   graphe                               GCN permuté (degrés préservés) 0.728   0.658    0.844
+   graphe                               GAT                  aléatoire 0.683   0.549    0.818
+   graphe                               GCN                       réel 0.594   0.420    0.743
+   graphe                               GAT                       réel 0.536   0.461    0.610
+
+  ABLATION — graphe réel contre les contrôles, par modèle :
+    GCN        réel − sans arêtes                  Δ = -0.286  p = 0.193
+    GCN        réel − aléatoire                    Δ = -0.176  p = 0.318
+    GCN        réel − permuté (degrés préservés)   Δ = -0.134  p = 0.421
+    GCN        réel − appris (k en validation)     Δ = -0.315  p = 0.149
+    GraphSAGE  réel − sans arêtes                  Δ = -0.007  p = 0.935
+    GraphSAGE  réel − aléatoire                    Δ = -0.008  p = 0.921
+    GraphSAGE  réel − permuté (degrés préservés)   Δ = -0.006  p = 0.939
+    GraphSAGE  réel − appris (k en validation)     Δ = -0.017  p = 0.837
+    GAT        réel − sans arêtes                  Δ = -0.339  p = 0.016
+    GAT        réel − aléatoire                    Δ = -0.147  p = 0.404
+    GAT        réel − permuté (degrés préservés)   Δ = -0.194  p = 0.231
+    GAT        réel − appris (k en validation)     Δ = -0.346  p = 0.067
+
+  Référence prédéfinie : Régression logistique (0.879)
+    GCN        (réel) − Régression logistique              Δ = -0.285  p = 0.211
+    GraphSAGE  (réel) − Régression logistique              Δ = -0.001  p = 0.992
+    GAT        (réel) − Régression logistique              Δ = -0.343  p = 0.040
+  (506 s)
+
+======================================================================================
+ESPEN Nigeria — n=4162, graphe réel : spatial (arêtes recalculées par pli), 4 plis
+======================================================================================
+     Type                            Modèle                     Graphe   AUC  IC bas  IC haut
+   graphe                         GraphSAGE                       réel 0.587   0.509    0.703
+   graphe                         GraphSAGE permuté (degrés préservés) 0.572   0.499    0.645
+   graphe                               GAT                sans arêtes 0.555   0.469    0.642
+   graphe                         GraphSAGE                sans arêtes 0.553   0.509    0.626
+   graphe                         GraphSAGE                  aléatoire 0.533   0.457    0.652
+classique             Régression logistique                          — 0.525   0.410    0.649
+classique Régression + prévalence du groupe                          — 0.525   0.410    0.648
+   graphe                               GAT permuté (degrés préservés) 0.517   0.480    0.556
+classique                   Forêt aléatoire                          — 0.504   0.442    0.567
+   graphe                               GCN   appris (k en validation) 0.494   0.367    0.628
+   graphe                               GCN permuté (degrés préservés) 0.488   0.411    0.565
+   graphe                               GCN                sans arêtes 0.488   0.418    0.598
+   graphe                               GAT   appris (k en validation) 0.487   0.411    0.556
+   graphe                         GraphSAGE   appris (k en validation) 0.482   0.337    0.651
+   graphe                               GAT                  aléatoire 0.479   0.340    0.566
+   graphe                               GCN                       réel 0.467   0.428    0.493
+   graphe                               GAT                       réel 0.464   0.434    0.492
+classique                 Gradient boosting                          — 0.451   0.340    0.526
+   graphe                               GCN                  aléatoire 0.438   0.331    0.533
+
+  ABLATION — graphe réel contre les contrôles, par modèle :
+    GCN        réel − sans arêtes                  Δ = -0.021  p = 0.776
+    GCN        réel − aléatoire                    Δ = +0.029  p = 0.720
+    GCN        réel − permuté (degrés préservés)   Δ = -0.022  p = 0.688
+    GCN        réel − appris (k en validation)     Δ = -0.027  p = 0.784
+    GraphSAGE  réel − sans arêtes                  Δ = +0.034  p = 0.484
+    GraphSAGE  réel − aléatoire                    Δ = +0.054  p = 0.357
+    GraphSAGE  réel − permuté (degrés préservés)   Δ = +0.016  p = 0.832
+    GraphSAGE  réel − appris (k en validation)     Δ = +0.105  p = 0.313
+    GAT        réel − sans arêtes                  Δ = -0.092  p = 0.391
+    GAT        réel − aléatoire                    Δ = -0.015  p = 0.883
+    GAT        réel − permuté (degrés préservés)   Δ = -0.053  p = 0.348
+    GAT        réel − appris (k en validation)     Δ = -0.024  p = 0.657
+
+  Référence prédéfinie : Régression logistique (0.525)
+    GCN        (réel) − Régression logistique              Δ = -0.058  p = 0.522
+    GraphSAGE  (réel) − Régression logistique              Δ = +0.062  p = 0.480
+    GAT        (réel) − Régression logistique              Δ = -0.062  p = 0.567
+  (715 s)
+
+======================================================================================
+Mbita (Kenya) — n=3426, graphe réel : même groupe (arêtes recalculées par pli), 3 plis
+======================================================================================
+     Type                            Modèle                     Graphe   AUC  IC bas  IC haut
+   graphe                         GraphSAGE permuté (degrés préservés) 0.745   0.654    0.907
+   graphe                               GAT permuté (degrés préservés) 0.721   0.626    0.870
+   graphe                               GCN permuté (degrés préservés) 0.694   0.588    0.833
+   graphe                         GraphSAGE                  aléatoire 0.675   0.598    0.815
+   graphe                               GAT   appris (k en validation) 0.673   0.584    0.741
+classique             Régression logistique                          — 0.653   0.594    0.685
+classique Régression + prévalence du groupe                          — 0.653   0.592    0.685
+   graphe                         GraphSAGE                sans arêtes 0.635   0.584    0.729
+   graphe                         GraphSAGE                       réel 0.630   0.500    0.778
+   graphe                               GCN   appris (k en validation) 0.622   0.593    0.667
+   graphe                               GCN                  aléatoire 0.609   0.368    0.889
+classique                 Gradient boosting                          — 0.609   0.271    0.944
+   graphe                               GAT                sans arêtes 0.606   0.574    0.625
+   graphe                         GraphSAGE   appris (k en validation) 0.593   0.574    0.608
+   graphe                               GCN                sans arêtes 0.592   0.520    0.667
+   graphe                               GAT                  aléatoire 0.583   0.361    0.815
+classique                   Forêt aléatoire                          — 0.569   0.292    0.796
+   graphe                               GCN                       réel 0.475   0.148    0.660
+   graphe                               GAT                       réel 0.341   0.325    0.352
+
+  ABLATION — graphe réel contre les contrôles, par modèle :
+    GCN        réel − sans arêtes                  Δ = -0.117  p = 0.751
+    GCN        réel − aléatoire                    Δ = -0.134  p = 0.808
+    GCN        réel − permuté (degrés préservés)   Δ = -0.218  p = 0.618
+    GCN        réel − appris (k en validation)     Δ = -0.147  p = 0.604
+    GraphSAGE  réel − sans arêtes                  Δ = -0.005  p = 0.982
+    GraphSAGE  réel − aléatoire                    Δ = -0.044  p = 0.528
+    GraphSAGE  réel − permuté (degrés préservés)   Δ = -0.115  p = 0.205
+    GraphSAGE  réel − appris (k en validation)     Δ = +0.037  p = 0.814
+    GAT        réel − sans arêtes                  Δ = -0.264  p = 0.016
+    GAT        réel − aléatoire                    Δ = -0.242  p = 0.360
+    GAT        réel − permuté (degrés préservés)   Δ = -0.380  p = 0.075
+    GAT        réel − appris (k en validation)     Δ = -0.332  p = 0.032
+
+  Référence prédéfinie : Régression logistique (0.653)
+    GCN        (réel) − Régression logistique              Δ = -0.178  p = 0.603
+    GraphSAGE  (réel) − Régression logistique              Δ = -0.023  p = 0.877
+    GAT        (réel) − Régression logistique              Δ = -0.312  p = 0.012
+  (2679 s)
+
+Lots exécutés : A, B — 171 lignes
+Écrit : ablation_A.csv, ablation_B.csv + ablation_tous.csv
+
+Écrit : sorties/ablation_B.csv
+--- b2_ablation_graphe.py [ok] 4181 s
+
+--- b4_raretee.py [en cours] démarré à 15:15:45
+
+================================================================================
+ESPEN Nigeria  —  n = 4162, graphe : spatial
+================================================================================
+    5 % des étiquettes vues (~166 nœuds) : classique Régression logistique 0.563  |  graphe GAT 0.598  |  Δ = +0.035   (177 s)
+   10 % des étiquettes vues (~332 nœuds) : classique Régression logistique 0.595  |  graphe GCN 0.548  |  Δ = -0.047   (70 s)
+   30 % des étiquettes vues (~998 nœuds) : classique Régression logistique 0.596  |  graphe GCN 0.591  |  Δ = -0.005   (70 s)
+  100 % des étiquettes vues (~3329 nœuds) : classique Forêt aléatoire 0.612  |  graphe GCN 0.572  |  Δ = -0.040   (75 s)
+
+================================================================================
+ESPEN districts  —  n = 758, graphe : spatial
+================================================================================
+    5 % des étiquettes vues (~30 nœuds) : classique Forêt aléatoire 0.666  |  graphe GAT 0.569  |  Δ = -0.097   (16 s)
+   10 % des étiquettes vues (~60 nœuds) : classique Forêt aléatoire 0.619  |  graphe GAT 0.625  |  Δ = +0.006   (17 s)
+   30 % des étiquettes vues (~181 nœuds) : classique Régression logistique 0.612  |  graphe GCN 0.650  |  Δ = +0.038   (16 s)
+  100 % des étiquettes vues (~606 nœuds) : classique Forêt aléatoire 0.778  |  graphe GCN 0.706  |  Δ = -0.071   (17 s)
+
+================================================================================
+Mbita (Kenya)  —  n = 3426, graphe : même groupe
+================================================================================
+    5 % des étiquettes vues (~137 nœuds) : classique Régression + prévalence du groupe 0.574  |  graphe GraphSAGE 0.633  |  Δ = +0.059   (580 s)
+   10 % des étiquettes vues (~274 nœuds) : classique Forêt aléatoire 0.608  |  graphe GraphSAGE 0.614  |  Δ = +0.006   (557 s)
+   30 % des étiquettes vues (~822 nœuds) : classique Régression + prévalence du groupe 0.653  |  graphe GraphSAGE 0.677  |  Δ = +0.024   (581 s)
+  100 % des étiquettes vues (~2740 nœuds) : classique Régression + prévalence du groupe 0.646  |  graphe GraphSAGE 0.629  |  Δ = -0.016   (584 s)
+
+================================================================================
+Burkina Faso  —  n = 1222, graphe : spatial
+================================================================================
+    5 % des étiquettes vues (~48 nœuds) : classique Régression + prévalence du groupe 0.834  |  graphe GraphSAGE 0.749  |  Δ = -0.085   (34 s)
+   10 % des étiquettes vues (~97 nœuds) : classique Régression + prévalence du groupe 0.881  |  graphe GraphSAGE 0.789  |  Δ = -0.092   (36 s)
+   30 % des étiquettes vues (~293 nœuds) : classique Régression + prévalence du groupe 0.867  |  graphe GraphSAGE 0.804  |  Δ = -0.063   (34 s)
+  100 % des étiquettes vues (~977 nœuds) : classique Forêt aléatoire 0.900  |  graphe GraphSAGE 0.872  |  Δ = -0.028   (38 s)
+
+================================================================================
+DDNTD multi-pays  —  n = 148, graphe : même groupe
+================================================================================
+    5 % des étiquettes vues (~5 nœuds) : classique Forêt aléatoire 0.825  |  graphe GAT 0.675  |  Δ = -0.150   (3 s)
+   10 % des étiquettes vues (~11 nœuds) : classique Forêt aléatoire 0.825  |  graphe GCN 0.500  |  Δ = -0.325   (3 s)
+   30 % des étiquettes vues (~35 nœuds) : classique Forêt aléatoire 0.825  |  graphe GCN 0.500  |  Δ = -0.325   (3 s)
+  100 % des étiquettes vues (~118 nœuds) : classique Forêt aléatoire 0.769  |  graphe GAT 0.609  |  Δ = -0.159   (4 s)
+
+================================================================================
+Nos données  —  n = 323, graphe : même groupe
+================================================================================
+    5 % des étiquettes vues (~12 nœuds) : classique Régression + prévalence du groupe 0.466  |  graphe GCN 0.500  |  Δ = +0.034   (14 s)
+   10 % des étiquettes vues (~25 nœuds) : classique Forêt aléatoire 0.553  |  graphe GraphSAGE 0.576  |  Δ = +0.023   (14 s)
+   30 % des étiquettes vues (~77 nœuds) : classique Régression + prévalence du groupe 0.512  |  graphe GraphSAGE 0.546  |  Δ = +0.034   (16 s)
+  100 % des étiquettes vues (~258 nœuds) : classique Régression + prévalence du groupe 0.561  |  graphe GraphSAGE 0.526  |  Δ = -0.035   (16 s)
+
+================================================================================
+ÉCART GRAPHE − CLASSIQUE, PAR NIVEAU DE SUPERVISION
+================================================================================
+étiquettes vues     5 %   10 %   30 %  100 %
+Jeu                                         
+Burkina Faso     -0.085 -0.092 -0.063 -0.028
+DDNTD multi-pays -0.150 -0.325 -0.325 -0.159
+ESPEN Nigeria     0.035 -0.047 -0.005 -0.040
+ESPEN districts  -0.097  0.006  0.038 -0.071
+Mbita (Kenya)     0.059  0.006  0.024 -0.016
+Nos données       0.034  0.023  0.034 -0.035
+
+Un Δ positif signifie que le meilleur modèle de graphe dépasse le meilleur classique.
+--- b4_raretee.py [ok] 2996 s
+
+--- b4b_raretee_replique.py [en cours] démarré à 16:05:42
+
+==================================================================================
+Nos données  —  8 tirages, 5 plis
+==================================================================================
+    5 % : Δ = -0.023 ± 0.039   [-0.101 ; +0.009]   2/8 tirages positifs   (168 s)
+   10 % : Δ = -0.001 ± 0.071   [-0.154 ; +0.066]   4/8 tirages positifs   (160 s)
+   30 % : Δ = -0.052 ± 0.077   [-0.181 ; +0.029]   3/8 tirages positifs   (168 s)
+  100 % : Δ = -0.025 ± 0.087   [-0.126 ; +0.142]   2/8 tirages positifs   (232 s)
+
+==================================================================================
+ESPEN Nigeria  —  6 tirages, 4 plis
+==================================================================================
+    5 % : Δ = -0.011 ± 0.062   [-0.110 ; +0.066]   4/6 tirages positifs   (341 s)
+   10 % : Δ = -0.038 ± 0.132   [-0.209 ; +0.187]   1/6 tirages positifs   (305 s)
+   30 % : Δ = -0.065 ± 0.080   [-0.161 ; +0.061]   1/6 tirages positifs   (314 s)
+  100 % : Δ = -0.031 ± 0.055   [-0.081 ; +0.058]   1/6 tirages positifs   (290 s)
+
+==================================================================================
+Mbita (Kenya)  —  4 tirages, 3 plis
+==================================================================================
+    5 % : Δ = -0.033 ± 0.036   [-0.075 ; +0.004]   1/4 tirages positifs   (1264 s)
+   10 % : Δ = -0.027 ± 0.041   [-0.075 ; +0.009]   2/4 tirages positifs   (1305 s)
+   30 % : Δ = -0.042 ± 0.022   [-0.074 ; -0.027]   0/4 tirages positifs   (1389 s)
+  100 % : Δ = -0.018 ± 0.012   [-0.028 ; -0.005]   0/4 tirages positifs   (1389 s)
+
+==================================================================================
+Burkina Faso  —  6 tirages, 4 plis
+==================================================================================
+    5 % : Δ = -0.102 ± 0.038   [-0.146 ; -0.044]   0/6 tirages positifs   (170 s)
+   10 % : Δ = -0.049 ± 0.022   [-0.091 ; -0.023]   0/6 tirages positifs   (225 s)
+   30 % : Δ = -0.072 ± 0.037   [-0.129 ; -0.027]   0/6 tirages positifs   (388 s)
+  100 % : Δ = -0.059 ± 0.041   [-0.107 ; -0.003]   0/6 tirages positifs   (313 s)
+
+==================================================================================
+SYNTHÈSE : écart graphe − classique (moyenne sur les tirages)
+==================================================================================
+lab              5 %   10 %   30 %  100 %
+Jeu                                      
+Burkina Faso  -0.102 -0.049 -0.072 -0.059
+ESPEN Nigeria -0.011 -0.038 -0.065 -0.031
+Mbita (Kenya) -0.033 -0.027 -0.042 -0.018
+Nos données   -0.023 -0.001 -0.052 -0.025
+--- b4b_raretee_replique.py [ok] 8442 s
+
+--- b5_topologie.py [en cours] démarré à 18:26:24
+========================================================================
+1. ENTITÉS
+========================================================================
+  enfants            324
+  groupes (écoles)   10
+  espèces            18  (dont 18 réellement isolées)
+  disques            11  → 6 antibiotiques distincts
+  parasite           1 (S. haematobium), avec une charge quantitative
+
+========================================================================
+2. RELATIONS STRUCTURELLES (observées dans le fichier)
+========================================================================
+  enfant —porte→ espèce    174 arêtes | degré : 164 à 0, 148 à 1, 10 à 2 | max 3
+  enfant —appartient→ groupe  partition stricte, 10 blocs de 10 à 54 enfants
+  enfant —porte→ parasite  250 arêtes, pondérées par la charge en œufs
+  souche —testée→ disque   634 arêtes sur 11 disques
+
+========================================================================
+3. TOPOLOGIE DES GRAPHES PROJETÉS
+========================================================================
+  a) co-portage enfant–enfant (partage d'au moins une espèce)
+       4648 arêtes | 171 composantes | plus grande = 142 enfants | isolés = 166
+       densité = 0.0888
+
+  b) co-occurrence espèce–espèce (chez un même enfant)
+       14 paires sur 153 possibles
+         Pseudomonas spp              ↔ S. saprophyticus             2 enfant(s)
+         S. saprophyticus             ↔ Candida spp                  2 enfant(s)
+         Acinetobacter                ↔ Micrococcus spp              1 enfant(s)
+         Aeromonas spp                ↔ S. epidermidis               1 enfant(s)
+         Enterobacter spp             ↔ S. epidermidis               1 enfant(s)
+         Enterobacter spp             ↔ S. saprophyticus             1 enfant(s)
+
+  c) même groupe (école)
+       10 cliques disjointes → 10 composantes, AUCUN chemin entre groupes
+       densité intra-groupe = 1 par construction
+
+  d) 10 plus proches voisins sur (âge, sexe) — le graphe de nos analyses
+       2309 arêtes | 14 composantes
+       100 % des arêtes relient deux enfants de MÊME sexe
+
+========================================================================
+4. RELATIONS INDIRECTES (chemins de longueur ≥ 2)
+========================================================================
+  enfant → groupe → enfant'                modéré       5906 paires sur 52326 possibles (11.3 %)
+  enfant → espèce → enfant'                modéré       4648 paires sur 52326 possibles (8.9 %) ; 12 enfants à 2 espèces
+  espèce → enfant → espèce'                clairsemé    14 paires d'espèces co-occurrentes
+  enfant → souche → mécanisme → classe     utilisable   relie oxacilline et pipéracilline par la PLP2a
+  enfant → parasite → ??? → bactérie       ROMPU        aucun nœud intermédiaire mesuré (pH, hématurie, immunité)
+
+Écrit : topologie_chemins.csv
+--- b5_topologie.py [ok] 20 s
+
+--- b6_synthese.py [en cours] démarré à 18:26:45
+
+=== SYNTHÈSE ===
+             Jeu                        Meilleur classique   Meilleur graphe  Δ AUC          Référence prédéfinie    Comparaison confirmatoire  Δ AUC confirmatoire  p (Nadeau-Bengio) Graphe bat classique                                    Homophilie max  p intra-groupe
+   ESPEN Nigeria                   Forêt aléatoire (0.631)       GAT (0.599) -0.032 Régression logistique (0.582) GAT vs Régression logistique                0.017              0.748                  non 0.333 (10 plus proches voisins sur les variables)           0.004
+ ESPEN districts                   Forêt aléatoire (0.579)       GCN (0.675)  0.096 Régression logistique (0.539) GAT vs Régression logistique                0.121              0.045                  oui                                   0.379 (spatial)           0.004
+   Mbita (Kenya) Régression + prévalence du groupe (0.599)       GAT (0.431) -0.167 Régression logistique (0.598) GAT vs Régression logistique               -0.167              0.019                  non                               0.108 (même groupe)           1.000
+    Burkina Faso                   Forêt aléatoire (0.874) GraphSAGE (0.874)  0.000 Régression logistique (0.860) GAT vs Régression logistique               -0.233              0.002                  non 0.397 (10 plus proches voisins sur les variables)           0.004
+DDNTD multi-pays                   Forêt aléatoire (0.830) GraphSAGE (0.642) -0.188 Régression logistique (0.360) GAT vs Régression logistique                0.130              0.746                  non 0.405 (10 plus proches voisins sur les variables)           0.004
+     Nos données Régression + prévalence du groupe (0.618) GraphSAGE (0.585) -0.033 Régression logistique (0.617) GAT vs Régression logistique               -0.092              0.339                  non                               0.157 (même groupe)           1.000
+
+=== HOMOPHILIE, tous graphes ===
+             Jeu                                    Graphe  Arêtes  Degré moyen  Homophilie (Lim)  p (permutation globale)  p (permutation intra-groupe)
+   ESPEN Nigeria          spatial, 10 plus proches voisins   25633       12.318             0.319                    0.001                         0.004
+   ESPEN Nigeria                               même groupe  269807      129.653             0.237                    0.001                         1.000
+   ESPEN Nigeria 10 plus proches voisins sur les variables   27290       13.114             0.333                    0.001                         0.004
+ ESPEN districts          spatial, 10 plus proches voisins    4601       12.140             0.379                    0.001                         0.004
+ ESPEN districts                               même groupe    8443       22.277             0.317                    0.001                         1.000
+ ESPEN districts 10 plus proches voisins sur les variables    5053       13.332             0.352                    0.001                         0.004
+   Mbita (Kenya)                               même groupe  218191      127.374             0.108                    0.001                         1.000
+   Mbita (Kenya) 10 plus proches voisins sur les variables   19541       11.407             0.034                    0.001                         0.004
+    Burkina Faso          spatial, 10 plus proches voisins    7435       12.169             0.368                    0.001                         0.004
+    Burkina Faso                               même groupe   66295      108.502             0.201                    0.001                         1.000
+    Burkina Faso 10 plus proches voisins sur les variables    8807       14.414             0.397                    0.001                         0.004
+DDNTD multi-pays                               même groupe    1534       20.730             0.294                    0.001                         1.000
+DDNTD multi-pays 10 plus proches voisins sur les variables     971       13.122             0.405                    0.001                         0.004
+     Nos données                               même groupe    5711       35.362             0.157                    0.001                         1.000
+     Nos données 10 plus proches voisins sur les variables    2127       13.170             0.042                    0.028                         0.622
+
+Figure : C:\Users\TRESOR MEGANE\Downloads\pipeline_complet_corrige_protocole_equitable (1)\pipeline_corrige\sorties\comparaison_jeux.png
+--- b6_synthese.py [ok] 19 s
+
+--- a7_gnn_patients.py [en cours] démarré à 18:27:04
+==============================================================================
+a7 — EXPÉRIENCE DU PLAN DE TRAVAIL : GNN sur graphe de patients
+==============================================================================
+
+Population : 210 enfants parasités avec âge, sexe et densité
+Cible      : culture bactérienne positive — 94 positifs (44.8 %)
+Variables  : âge, sexe, log2(1 + œufs)
+Groupes    : 9
+
+Plis utilisables (≥ 5 enfants, deux classes au test) : 9 (A, B, C, CA, CB, E, SA, SAX, SB)
+
+==============================================================================
+RÉSULTATS
+==============================================================================
+               Modèle      Type  AUC moyenne  écart-type  plis
+Régression logistique classique        0.668       0.162     9
+                  GAT    graphe        0.655       0.228     9
+      Forêt aléatoire classique        0.631       0.193     9
+            GraphSAGE    graphe        0.614       0.190     9
+                  GCN    graphe        0.613       0.214     9
+                  MLP classique        0.530       0.157     9
+
+Référence classique prédéfinie : Régression logistique (0.668)
+Modèle de graphe   Référence classique  Δ AUC  t corrigé  p (Nadeau-Bengio)  p permutation des groupes (exploratoire)
+             GCN Régression logistique -0.055     -1.373              0.207                                     0.047
+       GraphSAGE Régression logistique -0.054     -1.645              0.139                                     0.031
+             GAT Régression logistique -0.012     -0.319              0.758                                     0.750
+
+Contrôles anti-fuite :
+                                  contrôle résultat
+étiquettes inversées : adjacence inchangée   réussi
+perturbation test : scaler train invariant   réussi
+
+(113 s)  Écrit : gnn_patients.csv, gnn_patients_tests.csv, gnn_patients_controles.csv
+--- a7_gnn_patients.py [ok] 141 s
+
+--- e0_figure_architecture.py [en cours] démarré à 18:29:24
+22 étapes lues dans executer_tout.py : 0 = 1, A = 11, B = 8, Z = 2
+Écrit : architecture.png
+--- e0_figure_architecture.py [ok] 3 s
+
+--- a6_tableau_definitif.py [en cours] démarré à 18:29:28
+==============================================================================
+TABLEAU DE RÉSULTATS DÉFINITIF
+==============================================================================
+
+### Associations mesurées
+  Schistosomiase → Culture bactérienne positive
+      rapport de prévalence = 0.896 ; q = 0.597 ; non significatif (n = 324)
+  Charge parasitaire lourde → Culture bactérienne positive
+      rapport de prévalence = 0.873 ; q = 0.597 ; non significatif (n = 210)
+  Charge parasitaire (continue) → Culture bactérienne positive
+      rho de Spearman = -0.075 ; q = 0.504 ; non significatif (n = 210)
+  Schistosomiase → Portage de S. aureus
+      rapport de prévalence = 0.928 ; q = 0.781 ; non significatif (n = 324)
+  Charge parasitaire (continue) → Nombre de résistances
+      rho de Spearman = -0.032 ; q = 0.781 ; non significatif (n = 77)
+  Groupe scolaire → Culture bactérienne positive
+      V de Cramér = 0.451 ; q = 3.04e-10 ; significatif (n = 324)
+  Groupe scolaire → Portage de S. aureus
+      V de Cramér = 0.490 ; q = 1.91e-12 ; significatif (n = 324)
+  Groupe scolaire → Profil d'antibiogramme identique
+      écart de concordance = 0.109 ; q = 2.2e-19 ; significatif (n = 121)
+  Sexe masculin → Culture bactérienne positive
+      rapport de prévalence = 0.502 ; q = 5.17e-09 ; significatif (n = 324)
+
+### Question A
+  schistosomiase (positive/négative) ← variables bactériennes seules (régression log.)
+      AUC = 0.593 [0.510–0.679] ; p = 0.040 ; 10 plis
+  schistosomiase (positive/négative) ← variables bactériennes seules (forêt aléatoire)
+      AUC = 0.558 [0.500–0.607] ; p = 0.130 ; 10 plis
+  schistosomiase (positive/négative) ← bactéries + âge + sexe (régression log.)
+      AUC = 0.554 [0.447–0.668] ; p = 0.250 ; 10 plis
+  charge lourde, parmi les parasités ← variables bactériennes seules (régression log.)
+      AUC = 0.410 [0.331–0.485] ; p = 0.990 ; 9 plis
+  charge lourde, parmi les parasités ← variables bactériennes seules (forêt aléatoire)
+      AUC = 0.393 [0.303–0.481] ; p = 0.990 ; 9 plis
+  charge lourde, parmi les parasités ← bactéries + âge + sexe (régression log.)
+      AUC = 0.406 [0.293–0.518] ; p = 0.960 ; 9 plis
+
+### Question B
+  culture bactérienne positive ← parasite seul (statut + charge) (régression log.)
+      AUC = 0.499 [0.401–0.591] ; p = 0.520 ; 10 plis
+  culture bactérienne positive ← âge + sexe seuls (régression log.)
+      AUC = 0.651 [0.538–0.744] ; p = 0.010 ; 10 plis
+  culture bactérienne positive ← parasite + âge + sexe (régression log.)
+      AUC = 0.646 [0.557–0.727] ; p = 0.010 ; 10 plis
+  portage de S. aureus ← parasite seul (statut + charge) (régression log.)
+      AUC = 0.464 [0.397–0.520] ; p = 0.730 ; 8 plis
+  portage de S. aureus ← âge + sexe seuls (régression log.)
+      AUC = 0.620 [0.496–0.755] ; p = 0.010 ; 8 plis
+  portage de S. aureus ← parasite + âge + sexe (régression log.)
+      AUC = 0.598 [0.501–0.722] ; p = 0.060 ; 8 plis
+
+### Question C
+  Arêtes directes parasite ↔ bactérie (16 paires)
+      corrélation partielle maximale = 0.053 ; plus petit q = 0.621 ; 0 arête significative après BH
+
+### Graphe d'affections (tirage unique)
+  GCN — graphe corrélation partielle
+      AUC = 0.782 ± 0.103 ; Δ = +0.009 ; p = 0.763
+  Régression logistique (sans graphe)
+      AUC = 0.774 ± 0.112
+  GCN — graphe co-occurrence
+      AUC = 0.726 ± 0.155 ; Δ = -0.048 ; p = 0.321
+  GCN — graphe seuil sur le phi
+      AUC = 0.697 ± 0.113 ; Δ = -0.077 ; p = 0.099
+  Prévalence seule (sans graphe)
+      AUC = 0.500 ± 0.000
+
+### Ablation ciblée — toutes affections
+  régression logistique (sans graphe)
+      AUC = 0.751 ± 0.045 [0.668–0.815] sur 10 tirages
+  témoin : autant d'arêtes bactériennes retirées au hasard
+      AUC = 0.739 ± 0.044 [0.653–0.800] sur 10 tirages
+  graphe complet
+      AUC = 0.739 ± 0.043 [0.652–0.800] sur 10 tirages
+  sans arêtes schisto ↔ bactéries
+      AUC = 0.737 ± 0.041 [0.650–0.788] sur 10 tirages
+  aucune arête (borne mécanique)
+      AUC = 0.500 ± 0.000 [0.499–0.500] sur 10 tirages
+
+### Ablation ciblée — affections parasitaires
+  graphe complet
+      AUC = 0.612 ± 0.047 [0.526–0.660] sur 10 tirages
+  témoin : autant d'arêtes bactériennes retirées au hasard
+      AUC = 0.610 ± 0.049 [0.518–0.658] sur 10 tirages
+  sans arêtes schisto ↔ bactéries
+      AUC = 0.604 ± 0.040 [0.525–0.653] sur 10 tirages
+  régression logistique (sans graphe)
+      AUC = 0.578 ± 0.062 [0.454–0.677] sur 10 tirages
+  aucune arête (borne mécanique)
+      AUC = 0.500 ± 0.001 [0.496–0.500] sur 10 tirages
+
+### Épidémiologie ajustée
+  Schistosomiase positive (ajustée âge, sexe)
+      PR ajusté = 0.966 [0.759–1.230] ; p exploratoire = 0.781 ; 323 observations, 10 groupes
+  Âge (+1 année)
+      PR ajusté = 1.070 [1.010–1.133] ; p exploratoire = 0.022 ; 323 observations, 10 groupes
+  Sexe masculin (réf. féminin)
+      PR ajusté = 0.499 [0.350–0.710] ; p exploratoire = 0.000 ; 323 observations, 10 groupes
+
+### Prédiction bactérienne — enfants parasités (validation par groupe)
+  Régression logistique
+      AUC moyenne = 0.668 ± 0.162 ; 9 groupes évalués
+  GAT
+      AUC moyenne = 0.655 ± 0.228 ; 9 groupes évalués
+  Forêt aléatoire
+      AUC moyenne = 0.631 ± 0.193 ; 9 groupes évalués
+  GraphSAGE
+      AUC moyenne = 0.614 ± 0.190 ; 9 groupes évalués
+  GCN
+      AUC moyenne = 0.613 ± 0.214 ; 9 groupes évalués
+  MLP
+      AUC moyenne = 0.530 ± 0.157 ; 9 groupes évalués
+
+### Comparaison prédéfinie — enfants parasités
+  GCN
+      référence = Régression logistique ; Δ AUC = -0.055 ; p exploratoire = 0.207
+  GraphSAGE
+      référence = Régression logistique ; Δ AUC = -0.054 ; p exploratoire = 0.139
+  GAT
+      référence = Régression logistique ; Δ AUC = -0.012 ; p exploratoire = 0.758
+
+### Métriques complémentaires — enfants parasités
+  Régression logistique : Accuracy
+      moyenne par groupe = 0.648
+  Régression logistique : Balanced accuracy
+      moyenne par groupe = 0.638
+  Régression logistique : Précision
+      moyenne par groupe = 0.594
+  Régression logistique : Sensibilité
+      moyenne par groupe = 0.654
+  Régression logistique : Spécificité
+      moyenne par groupe = 0.622
+  Régression logistique : F1
+      moyenne par groupe = 0.588
+  Régression logistique : ROC-AUC
+      moyenne par groupe = 0.668
+  Forêt aléatoire : Accuracy
+      moyenne par groupe = 0.596
+  Forêt aléatoire : Balanced accuracy
+      moyenne par groupe = 0.603
+  Forêt aléatoire : Précision
+      moyenne par groupe = 0.560
+  Forêt aléatoire : Sensibilité
+      moyenne par groupe = 0.640
+  Forêt aléatoire : Spécificité
+      moyenne par groupe = 0.565
+  Forêt aléatoire : F1
+      moyenne par groupe = 0.546
+  Forêt aléatoire : ROC-AUC
+      moyenne par groupe = 0.631
+  MLP : Accuracy
+      moyenne par groupe = 0.547
+  MLP : Balanced accuracy
+      moyenne par groupe = 0.569
+  MLP : Précision
+      moyenne par groupe = 0.532
+  MLP : Sensibilité
+      moyenne par groupe = 0.587
+  MLP : Spécificité
+      moyenne par groupe = 0.551
+  MLP : F1
+      moyenne par groupe = 0.512
+  MLP : ROC-AUC
+      moyenne par groupe = 0.530
+  GCN : Accuracy
+      moyenne par groupe = 0.628
+  GCN : Balanced accuracy
+      moyenne par groupe = 0.626
+  GCN : Précision
+      moyenne par groupe = 0.608
+  GCN : Sensibilité
+      moyenne par groupe = 0.659
+  GCN : Spécificité
+      moyenne par groupe = 0.593
+  GCN : F1
+      moyenne par groupe = 0.554
+  GCN : ROC-AUC
+      moyenne par groupe = 0.613
+  GraphSAGE : Accuracy
+      moyenne par groupe = 0.617
+  GraphSAGE : Balanced accuracy
+      moyenne par groupe = 0.590
+  GraphSAGE : Précision
+      moyenne par groupe = 0.558
+  GraphSAGE : Sensibilité
+      moyenne par groupe = 0.582
+  GraphSAGE : Spécificité
+      moyenne par groupe = 0.597
+  GraphSAGE : F1
+      moyenne par groupe = 0.517
+  GraphSAGE : ROC-AUC
+      moyenne par groupe = 0.614
+  GAT : Accuracy
+      moyenne par groupe = 0.604
+  GAT : Balanced accuracy
+      moyenne par groupe = 0.630
+  GAT : Précision
+      moyenne par groupe = 0.426
+  GAT : Sensibilité
+      moyenne par groupe = 0.456
+  GAT : Spécificité
+      moyenne par groupe = 0.804
+  GAT : F1
+      moyenne par groupe = 0.406
+  GAT : ROC-AUC
+      moyenne par groupe = 0.655
+
+### Validation externe de la chaîne
+  ESPEN Nigeria
+      meilleur modèle Forêt aléatoire : AUC = 0.671 ; p = 0.016 (n = 4162)
+  ESPEN districts
+      meilleur modèle Forêt aléatoire : AUC = 0.735 ; p = 0.016 (n = 758)
+  Mbita (Kenya)
+      meilleur modèle Régression logistique : AUC = 0.694 ; p = 0.016 (n = 3426)
+  Burkina Faso
+      meilleur modèle Forêt aléatoire : AUC = 0.876 ; p = 0.016 (n = 1222)
+  Nos données
+      meilleur modèle Régression logistique : AUC = 0.623 ; p = 0.066 (n = 323)
+
+### Graphe contre classique
+  ESPEN Nigeria
+      GAT vs Régression logistique (0.582) : Δ = +0.017 ; p exploratoire = 0.748 ; le graphe l'emporte : non
+  ESPEN districts
+      GAT vs Régression logistique (0.539) : Δ = +0.121 ; p exploratoire = 0.045 ; le graphe l'emporte : oui
+  Mbita (Kenya)
+      GAT vs Régression logistique (0.598) : Δ = -0.167 ; p exploratoire = 0.019 ; le graphe l'emporte : non
+  Burkina Faso
+      GAT vs Régression logistique (0.860) : Δ = -0.233 ; p exploratoire = 0.002 ; le graphe l'emporte : non
+  DDNTD multi-pays
+      GAT vs Régression logistique (0.360) : Δ = +0.130 ; p exploratoire = 0.746 ; le graphe l'emporte : non
+  Nos données
+      GAT vs Régression logistique (0.617) : Δ = -0.092 ; p exploratoire = 0.339 ; le graphe l'emporte : non
+
+### Homophilie (k-NN sur les variables)
+  ESPEN Nigeria
+      homophilie de Lim = 0.333 ; p global = 0.001 ; p intra-groupe = 0.004
+  ESPEN districts
+      homophilie de Lim = 0.352 ; p global = 0.001 ; p intra-groupe = 0.004
+  Mbita (Kenya)
+      homophilie de Lim = 0.034 ; p global = 0.001 ; p intra-groupe = 0.004
+  Burkina Faso
+      homophilie de Lim = 0.397 ; p global = 0.001 ; p intra-groupe = 0.004
+  DDNTD multi-pays
+      homophilie de Lim = 0.405 ; p global = 0.001 ; p intra-groupe = 0.004
+  Nos données
+      homophilie de Lim = 0.042 ; p global = 0.028 ; p intra-groupe = 0.622
+
+==============================================================================
+PROVENANCE DES SOURCES
+==============================================================================
+  aretes_schisto_bacteries.csv                 20261208T201015-0f122f  a3_trois_questions.py          4ee01fe9aee9
+  associations_mesurees.csv                    20261208T201015-0f122f  a1_associations_mesurees.py    d6496575bdfa
+  comparaison_homophilie.csv                   20261209T002418-7f5028  b1_banc_homophilie.py          ec15024e7b0c
+  exp2_exp4_global.csv                         20261208T201015-0f122f  a5_ablation_aretes.py          06f07e6b2a9c
+  exp2_exp4_parasitaire.csv                    20261208T201015-0f122f  a5_ablation_aretes.py          06f07e6b2a9c
+  gnn_patients.csv                             20261209T105850-ab20de  a7_gnn_patients.py             cbc651bf6b87
+  gnn_patients_metriques.csv                   20261209T105850-ab20de  a7_gnn_patients.py             cbc651bf6b87
+  gnn_patients_tests.csv                       20261209T105850-ab20de  a7_gnn_patients.py             cbc651bf6b87
+  graphe_affections_resultats_corrige.csv      20261208T201015-0f122f  a4_graphe_affections.py        19ee00f8aaac
+  pr_ajuste_groupes.csv                        20261209T105850-ab20de  e4_pr_ajuste_groupes.py        1f2f0bc8a189
+  signature_tous_jeux.csv                      20261209T002418-7f5028  b3b_signature_externes.py      93c698460b28
+  synthese_comparaison.csv                     20261209T105850-ab20de  b6_synthese.py                 ab7332e7eb93
+  trois_questions.csv                          20261208T201015-0f122f  a3_trois_questions.py          4ee01fe9aee9
+
+[INFO] 3 campagnes distinctes et identifiées :
+      20261208T201015-0f122f (13 sorties) : aretes_schisto_bacteries.csv, aretes_schisto_par_pli.csv, aretes_toutes.csv, associations_mesurees.csv, controle_novobiocine.csv, densite_graphes.csv, exp2_exp4_global.csv, exp2_exp4_parasitaire.csv, exp2_tests.csv, graphe_affections_resultats_corrige.csv, signature_nos_donnees.csv, topologie_chemins.csv, trois_questions.csv
+      20261209T002418-7f5028 (2 sorties) : comparaison_homophilie.csv, signature_tous_jeux.csv
+      20261209T105850-ab20de (9 sorties) : ablation_tous.csv, architecture.png, gnn_patients.csv, gnn_patients_controles.csv, gnn_patients_metriques.csv, gnn_patients_metriques_par_groupe.csv, gnn_patients_tests.csv, pr_ajuste_groupes.csv, synthese_comparaison.csv
+    Les campagnes sont conservées telles quelles ; la traçabilité de chaque fichier est contrôlée.
+    Les comparaisons restent limitées aux résultats d'un même protocole expérimental.
+[!] comparaison_homophilie.csv: empreinte du producteur b1_banc_homophilie.py différente; relancer cette étape.
+[!] Code modifié : comparaison_homophilie.csv
+ÉCHEC DE PROVENANCE : synthèse finale non publiée.
+--- a6_tableau_definitif.py [ÉCHEC (code 1)] 2 s
+

@@ -1,0 +1,7 @@
+Jeu,Meilleur classique,Meilleur graphe,Δ AUC,Référence prédéfinie,Comparaison confirmatoire,Δ AUC confirmatoire,p (Nadeau-Bengio),Graphe bat classique,Homophilie max,p intra-groupe
+ESPEN Nigeria,Forêt aléatoire (0.631),GAT (0.599),-0.031830178214537264,Régression logistique (0.582),GAT vs Régression logistique,0.0166943963583288,0.7474055390245007,non,0.333 (10 plus proches voisins sur les variables),0.0039840637450199
+ESPEN districts,Forêt aléatoire (0.579),GCN (0.675),0.09580891330891328,Régression logistique (0.539),GAT vs Régression logistique,0.1214976569324395,0.0453884938174811,oui,0.379 (spatial),0.0039840637450199
+Mbita (Kenya),Régression + prévalence du groupe (0.599),GAT (0.428),-0.17088272679096372,Régression logistique (0.598),GAT vs Régression logistique,-0.1702413768898985,0.0201970800692083,non,0.108 (même groupe),1.0
+Burkina Faso,Forêt aléatoire (0.874),GraphSAGE (0.874),0.0002897445919752828,Régression logistique (0.860),GAT vs Régression logistique,-0.2337441761315972,0.0015601719830318,non,0.397 (10 plus proches voisins sur les variables),0.0039840637450199
+DDNTD multi-pays,Forêt aléatoire (0.830),GraphSAGE (0.642),-0.18793522267206486,Régression logistique (0.360),GAT vs Régression logistique,0.1300910931174088,0.7455262803869487,non,0.405 (10 plus proches voisins sur les variables),0.0039840637450199
+Nos données,Régression + prévalence du groupe (0.618),GraphSAGE (0.585),-0.03292436955298916,Régression logistique (0.617),GAT vs Régression logistique,-0.0921444042176937,0.3388104936358271,non,0.157 (même groupe),1.0

@@ -1,0 +1,104 @@
+Jeu,comparaison,Δ AUC,p,Type,Modèle,Graphe,AUC,IC bas,IC haut,plis
+Nos données,GCN : réel − sans arêtes,-0.023125058349945937,0.8133351029305889,,,,,,,
+Nos données,GCN : réel − aléatoire,0.06508526643271761,0.6867293465420925,,,,,,,
+Nos données,GCN : réel − permuté (degrés préservés),-0.06343418949865731,0.29973573753128324,,,,,,,
+Nos données,GCN : réel − appris (k en validation),-0.034473916887709954,0.6127088671167291,,,,,,,
+Nos données,GraphSAGE : réel − sans arêtes,-0.13921327797639638,0.4803087813067235,,,,,,,
+Nos données,GraphSAGE : réel − aléatoire,-0.08643895771894261,0.6296120041730568,,,,,,,
+Nos données,GraphSAGE : réel − permuté (degrés préservés),-0.06622087307994351,0.5669231183836598,,,,,,,
+Nos données,GraphSAGE : réel − appris (k en validation),-0.12053242609464498,0.3936090270852721,,,,,,,
+Nos données,GAT : réel − sans arêtes,-0.0484564585838948,0.7563891334554049,,,,,,,
+Nos données,GAT : réel − aléatoire,0.03285715658654198,0.8779969703603092,,,,,,,
+Nos données,GAT : réel − permuté (degrés préservés),-0.0252395093661959,0.8797012050893338,,,,,,,
+Nos données,GAT : réel − appris (k en validation),-0.0923028732886304,0.5568882905624364,,,,,,,
+Nos données,GCN (réel) − Régression logistique,-0.051410984068405385,0.39339193790815385,,,,,,,
+Nos données,GraphSAGE (réel) − Régression logistique,-0.10578523924850758,0.5901334717715065,,,,,,,
+Nos données,GAT (réel) − Régression logistique,-0.0796001861706509,0.6335719050692044,,,,,,,
+Nos données,,,,classique,Régression logistique,—,0.6240744119698393,0.456371635610766,0.8291025641025642,4.0
+Nos données,,,,classique,Forêt aléatoire,—,0.5827942004272588,0.4519369779396016,0.7356410256410255,4.0
+Nos données,,,,classique,Gradient boosting,—,0.5905772045296034,0.44908572499464555,0.7689102564102565,4.0
+Nos données,,,,classique,Régression + prévalence du groupe,—,0.617713924631091,0.4524527044513458,0.8146794871794871,4.0
+Nos données,,,,graphe,GCN,réel,0.5726634279014339,0.3716485507246376,0.796577942999653,4.0
+Nos données,,,,graphe,GCN,appris (k en validation),0.6071373447891438,0.41159107946026985,0.8249358974358973,4.0
+Nos données,,,,graphe,GCN,aléatoire,0.5075781614687163,0.3588218390804598,0.6726290014333492,4.0
+Nos données,,,,graphe,GCN,permuté (degrés préservés),0.6360976174000912,0.47844979296066253,0.8648717948717949,4.0
+Nos données,,,,graphe,GCN,sans arêtes,0.5957884862513798,0.42306302206039836,0.8640384615384616,4.0
+Nos données,,,,graphe,GraphSAGE,réel,0.5182891727213317,0.28045977011494255,0.7829222408026757,4.0
+Nos données,,,,graphe,GraphSAGE,appris (k en validation),0.6388215988159767,0.5270333583208395,0.848525641025641,4.0
+Nos données,,,,graphe,GraphSAGE,aléatoire,0.6047281304402743,0.44899871492825005,0.8143236074270557,4.0
+Nos données,,,,graphe,GraphSAGE,permuté (degrés préservés),0.5845100458012752,0.4314655172413793,0.7567307692307692,4.0
+Nos données,,,,graphe,GraphSAGE,sans arêtes,0.6575024506977281,0.48576086956521736,0.9098143236074271,4.0
+Nos données,,,,graphe,GAT,réel,0.5444742257991884,0.31781609195402294,0.7919429708222812,4.0
+Nos données,,,,graphe,GAT,appris (k en validation),0.6367770990878188,0.45724120082815733,0.8673717948717949,4.0
+Nos données,,,,graphe,GAT,aléatoire,0.5116170692126464,0.48352163204112225,0.5445192307692308,4.0
+Nos données,,,,graphe,GAT,permuté (degrés préservés),0.5697137351653843,0.47712973870207753,0.6516025641025641,4.0
+Nos données,,,,graphe,GAT,sans arêtes,0.5929306843830832,0.4223000107089312,0.799423076923077,4.0
+ESPEN districts,GCN : réel − sans arêtes,0.2660902255639097,0.563313655085139,,,,,,,
+ESPEN districts,GCN : réel − aléatoire,0.11195488721804503,0.42830634410229496,,,,,,,
+ESPEN districts,GCN : réel − permuté (degrés préservés),7.518796992478372e-05,0.999481468510832,,,,,,,
+ESPEN districts,GCN : réel − appris (k en validation),0.32947368421052625,0.29888622647331964,,,,,,,
+ESPEN districts,GraphSAGE : réel − sans arêtes,-0.26263157894736844,0.11565054803579611,,,,,,,
+ESPEN districts,GraphSAGE : réel − aléatoire,-0.13849624060150378,0.7878554800150943,,,,,,,
+ESPEN districts,GraphSAGE : réel − permuté (degrés préservés),-0.28984962406015036,0.13135162110388743,,,,,,,
+ESPEN districts,GraphSAGE : réel − appris (k en validation),0.0269172932330827,0.0504005731129864,,,,,,,
+ESPEN districts,GAT : réel − sans arêtes,-0.10563909774436098,0.6576774177615321,,,,,,,
+ESPEN districts,GAT : réel − aléatoire,-0.28924812030075187,0.20554562470921467,,,,,,,
+ESPEN districts,GAT : réel − permuté (degrés préservés),-0.29774436090225576,0.37649374997434837,,,,,,,
+ESPEN districts,GAT : réel − appris (k en validation),-0.10503759398496243,0.5924817844318393,,,,,,,
+ESPEN districts,GCN (réel) − Régression logistique,0.19022556390977435,0.7130934464276284,,,,,,,
+ESPEN districts,GraphSAGE (réel) − Régression logistique,-0.16225563909774438,0.41168749264652904,,,,,,,
+ESPEN districts,GAT (réel) − Régression logistique,-0.12203007518796999,0.6408728407145179,,,,,,,
+ESPEN districts,,,,classique,Régression logistique,—,0.43022556390977446,0.1747368421052632,0.6857142857142857,2.0
+ESPEN districts,,,,classique,Forêt aléatoire,—,0.5806766917293233,0.40421052631578946,0.7571428571428571,2.0
+ESPEN districts,,,,classique,Gradient boosting,—,0.6482706766917293,0.5536842105263158,0.7428571428571429,2.0
+ESPEN districts,,,,classique,Régression + prévalence du groupe,—,0.4354887218045113,0.18526315789473688,0.6857142857142857,2.0
+ESPEN districts,,,,graphe,GCN,réel,0.6204511278195488,0.5714285714285714,0.6694736842105262,2.0
+ESPEN districts,,,,graphe,GCN,appris (k en validation),0.29097744360902256,0.2105263157894737,0.37142857142857144,2.0
+ESPEN districts,,,,graphe,GCN,aléatoire,0.5084962406015038,0.4884210526315789,0.5285714285714286,2.0
+ESPEN districts,,,,graphe,GCN,permuté (degrés préservés),0.620375939849624,0.5978947368421053,0.6428571428571429,2.0
+ESPEN districts,,,,graphe,GCN,sans arêtes,0.3543609022556391,0.1515789473684211,0.5571428571428572,2.0
+ESPEN districts,,,,graphe,GraphSAGE,réel,0.2679699248120301,0.1073684210526316,0.4285714285714286,2.0
+ESPEN districts,,,,graphe,GraphSAGE,appris (k en validation),0.24105263157894738,0.08210526315789474,0.4,2.0
+ESPEN districts,,,,graphe,GraphSAGE,aléatoire,0.40646616541353386,0.2571428571428572,0.5557894736842105,2.0
+ESPEN districts,,,,graphe,GraphSAGE,permuté (degrés préservés),0.5578195488721804,0.44421052631578944,0.6714285714285715,2.0
+ESPEN districts,,,,graphe,GraphSAGE,sans arêtes,0.5306015037593985,0.33263157894736844,0.7285714285714286,2.0
+ESPEN districts,,,,graphe,GAT,réel,0.30819548872180447,0.20210526315789473,0.41428571428571426,2.0
+ESPEN districts,,,,graphe,GAT,appris (k en validation),0.4132330827067669,0.19789473684210526,0.6285714285714286,2.0
+ESPEN districts,,,,graphe,GAT,aléatoire,0.5974436090225563,0.5663157894736841,0.6285714285714286,2.0
+ESPEN districts,,,,graphe,GAT,permuté (degrés préservés),0.6059398496240602,0.5571428571428572,0.6547368421052632,2.0
+ESPEN districts,,,,graphe,GAT,sans arêtes,0.41383458646616544,0.1705263157894737,0.6571428571428571,2.0
+DDNTD multi-pays,jeu écarté : aucun pli exploitable,,,—,—,—,,,,0.0
+Burkina Faso,GCN : réel − sans arêtes,-0.2855109697402053,0.19278005395379072,,,,,,,
+Burkina Faso,GCN : réel − aléatoire,-0.17588223479955667,0.31832719071317306,,,,,,,
+Burkina Faso,GCN : réel − permuté (degrés préservés),-0.13364206422216207,0.4210888987275234,,,,,,,
+Burkina Faso,GCN : réel − appris (k en validation),-0.31544066454317987,0.14943374276099175,,,,,,,
+Burkina Faso,GraphSAGE : réel − sans arêtes,-0.007278605585001263,0.9351042569999908,,,,,,,
+Burkina Faso,GraphSAGE : réel − aléatoire,-0.007906982359109027,0.9208659744678871,,,,,,,
+Burkina Faso,GraphSAGE : réel − permuté (degrés préservés),-0.006142850987480464,0.9394707510437337,,,,,,,
+Burkina Faso,GraphSAGE : réel − appris (k en validation),-0.01695698904728482,0.8369708177019017,,,,,,,
+Burkina Faso,GAT : réel − sans arêtes,-0.3386887328869167,0.01606253317097317,,,,,,,
+Burkina Faso,GAT : réel − aléatoire,-0.1470688842460801,0.4044271356856375,,,,,,,
+Burkina Faso,GAT : réel − permuté (degrés préservés),-0.19422734626860705,0.23113142933927677,,,,,,,
+Burkina Faso,GAT : réel − appris (k en validation),-0.346197933015465,0.06734180408137247,,,,,,,
+Burkina Faso,GCN (réel) − Régression logistique,-0.2845774338095176,0.21143446880770322,,,,,,,
+Burkina Faso,GraphSAGE (réel) − Régression logistique,-0.000661028455405499,0.9916450407624637,,,,,,,
+Burkina Faso,GAT (réel) − Régression logistique,-0.34313759026809687,0.039650961610034674,,,,,,,
+Burkina Faso,,,,classique,Régression logistique,—,0.878768548481655,0.8131301939058172,0.944275486964499,4.0
+Burkina Faso,,,,classique,Forêt aléatoire,—,0.8704329654127484,0.788033203355784,0.9398491912346654,4.0
+Burkina Faso,,,,classique,Gradient boosting,—,0.8452638171201079,0.7368053093859545,0.9358799960427385,4.0
+Burkina Faso,,,,classique,Régression + prévalence du groupe,—,0.8779785320423444,0.8111168609783568,0.9448402031063321,4.0
+Burkina Faso,,,,graphe,GCN,réel,0.5941911146721374,0.4204189068100358,0.7425344738364129,4.0
+Burkina Faso,,,,graphe,GCN,appris (k en validation),0.9096317792153172,0.8775412087912088,0.9541347709965349,4.0
+Burkina Faso,,,,graphe,GCN,aléatoire,0.770073349471694,0.7301424233661076,0.8419986263736263,4.0
+Burkina Faso,,,,graphe,GCN,permuté (degrés préservés),0.7278331788942994,0.6576344707923655,0.844172932330827,4.0
+Burkina Faso,,,,graphe,GCN,sans arêtes,0.8797020844123427,0.8291985023286963,0.930205666495989,4.0
+Burkina Faso,,,,graphe,GraphSAGE,réel,0.8781075200262495,0.7577380952380954,0.977346816862946,4.0
+Burkina Faso,,,,graphe,GraphSAGE,appris (k en validation),0.8950645090735343,0.848543423335667,0.9415855948114014,4.0
+Burkina Faso,,,,graphe,GraphSAGE,aléatoire,0.8860145023853585,0.8322547258835348,0.9397742788871821,4.0
+Burkina Faso,,,,graphe,GraphSAGE,permuté (degrés préservés),0.8842503710137299,0.8353018172962772,0.9331989247311827,4.0
+Burkina Faso,,,,graphe,GraphSAGE,sans arêtes,0.8853861256112507,0.8169736081093422,0.9537986431131592,4.0
+Burkina Faso,,,,graphe,GAT,réel,0.5356309582135581,0.4608111561799235,0.6103620990717764,4.0
+Burkina Faso,,,,graphe,GAT,appris (k en validation),0.8818288912290231,0.7982664150254178,0.9443178546252444,4.0
+Burkina Faso,,,,graphe,GAT,aléatoire,0.6826998424596382,0.5486194808775453,0.8175739513256828,4.0
+Burkina Faso,,,,graphe,GAT,permuté (degrés préservés),0.7298583044821652,0.6257598435017789,0.8439565195884449,4.0
+Burkina Faso,,,,graphe,GAT,sans arêtes,0.8743196911004748,0.8194822559133165,0.9367445054945055,4.0

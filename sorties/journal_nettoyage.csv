@@ -1,0 +1,15 @@
+étape,portée,action,motif
+1,« Infection Bactérienne »,supprimée,"valait « Infecté » pour une levure sans bactérie (C50, M48, SB38)"
+1,culture_bacterienne_positive / nb_especes_bacteriennes,créées,dérivées des 16 colonnes d'espèces ; règle explicite et vérifiable
+2,« Infection fongique »,supprimée,cochée pour Candida albicans seulement ; 3 porteurs de Candida spp déclarés « Non infecté »
+2,levure_isolee / espece_levure,créées,"5 enfants ont une levure, contre 2 déclarés par l'ancienne colonne"
+3,code(s) C58 — 2 lignes,supprimées,doublon de code avec statut bactérien contradictoire ; aucune des deux n'étant vérifiable
+4,enfant BS35 (feuille Infection),renommé SB35,"codes inversés : BS35 et SB35 désignent le même enfant, porteur de S. saprophyticus dans les deux feuilles et absent de l'autre à chaque fois ; supprime le groupe BS à un seul enfant"
+4,"lignes d'antibiogramme B75, CB323",ignorées,codes absents de la feuille Infection et lignes entièrement vides : aucune information
+5,"103 lignes, colonnes du bloc S. saprophyticus",remises à « A »,"le bloc 2 reproduit le bloc 1 à l'identique (97 cas sur 98) chez des enfants ne portant pas S. saprophyticus. Deux explications restent possibles et non départageables sans le cahier de laboratoire : (A) duplication accidentelle dans Excel ; (B) le bloc 2 est un second panneau appliqué à la même souche de S. aureus, les en-têtes désignant des panneaux et non des espèces. Dans les deux cas ces résultats portent sur S. aureus et non sur S. saprophyticus : les attribuer à S. saprophyticus serait une erreur. Les mesures elles-mêmes restent disponibles dans le bloc SA_*."
+6,colonne « Groupe »,créée,"préfixe alphabétique du code (A, B, BS, C, CA, CB, E, M, SA, SAX, SB)"
+6,feuilles Infection et Antibiogramme,fusionnées,une ligne par enfant ; disques renommés SA_* (S. aureus) et SS_* (S. saprophyticus)
+6,colonnes d'espèces de la feuille Antibiogramme,non reprises,"doublon de celles de la feuille Infection, divergent sur 8 enfants — écart tracé par desaccord_SA / desaccord_SS"
+8,"16 enfants — B21, B38, B45, B66, B69, C18, CA281, CA294, CA297, CA310, CA333, CA338, CB251, M23, M28, SA54",supprimés,lignes contradictoires : desaccord_SA = 6 ; desaccord_SS = 2 ; antibiogramme_sans_germe = 11 ; NOV_hors_saprophyticus = 0 (un enfant peut cumuler plusieurs motifs)
+8,"colonnes desaccord_SA, desaccord_SS, antibiogramme_lu, antibiogramme_sans_germe, NOV_hors_saprophyticus",supprimées,devenues inutiles : toutes les lignes qu'elles signalaient ont été retirées
+9,"4 enfants — C89, CA339, M71, SA88, colonnes SA_*",vidées,"antibiogramme consigné dans le bloc 1 alors que l'enfant ne porte pas S. aureus : la souche testée est une autre espèce (Pantoea, Aeromonas, S. epidermidis, Enterobacter). Résultats réels mais non attribuables à S. aureus."

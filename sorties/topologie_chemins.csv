@@ -1,0 +1,6 @@
+méta-chemin,état,constat
+enfant → groupe → enfant',modéré,5906 paires sur 52326 possibles (11.3 %)
+enfant → espèce → enfant',modéré,4648 paires sur 52326 possibles (8.9 %) ; 12 enfants à 2 espèces
+espèce → enfant → espèce',clairsemé,14 paires d'espèces co-occurrentes
+enfant → souche → mécanisme → classe,utilisable,relie oxacilline et pipéracilline par la PLP2a
+enfant → parasite → ??? → bactérie,ROMPU,"aucun nœud intermédiaire mesuré (pH, hématurie, immunité)"

@@ -1,0 +1,1471 @@
+source_noeud,cible_noeud,relation,statut,référence
+enfant:A011,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A011,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:A012,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A012,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A014,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A014,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A015,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A018,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A018,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A021,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A021,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A021,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:A024,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A024,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A025,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A025,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A027,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A027,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A03,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A03,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A030,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A030,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A031,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A032,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A032,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A035,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A036,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A036,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A045,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A045,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A047,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A047,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:A048,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A048,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A048,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:A050,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A053,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A055,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A059,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A059,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A061,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A061,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A062,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A064,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A064,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A065,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A065,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A066,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:A066,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A071,groupe:A,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B1,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B1,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B12,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B12,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B13,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B13,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B15,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B15,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B16,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B16,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B17,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B17,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B19,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B19,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B20,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B28,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B32,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B32,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B36,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B36,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B39,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B39,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B40,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B40,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B42,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B42,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B43,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B43,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B46,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B46,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B49,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B5,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B5,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B50,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B50,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B51,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B51,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B52,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B53,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B59,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B61,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B61,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B64,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B64,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B65,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B65,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B67,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B67,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:B68,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B68,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B7,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B7,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B72,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B72,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:B78,groupe:B,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:B78,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C02,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C02,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C03,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C04,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C10,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C12,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C12,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C14,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C14,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C14,espèce:Pantoea spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C17,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C20,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C24,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C31,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C34,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C38,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C40,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C40,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C46,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C48,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C50,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C50,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C50,levure:Candida albicans,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C52,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C55,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C57,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C61,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C63,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C68,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C68,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C69,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C70,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C73,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C78,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C87,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C89,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C89,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:C89,espèce:Pantoea spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,groupe:C,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA276,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA276,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA278,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA278,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA279,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA290,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA290,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA291,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA292,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA292,espèce:Acinetobacter,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA292,espèce:Micrococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA293,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA295,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA295,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA298,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA298,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA299,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,levure:Candida spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA300,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA304,espèce:Proteus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA305,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA309,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA314,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA315,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA319,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA319,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA323,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA323,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA324,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA326,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA326,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA330,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA330,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA334,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA334,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA337,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA337,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA339,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA339,espèce:Enterobacter spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA339,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA342,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA342,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA342,espèce:Escherichia coli,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA343,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA345,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA345,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA348,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA349,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA349,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA352,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA352,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA355,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA357,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA357,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA357,espèce:Aeromonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA357,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,groupe:CA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CA358,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB195,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB196,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB196,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB200,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB200,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB202,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB202,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB205,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB205,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB211,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB211,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB212,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB213,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB213,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB214,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB214,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB215,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB215,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB215,espèce:Serratia spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB216,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB216,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB217,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB217,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB223,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB223,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB227,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB227,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB227,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB232,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB232,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB233,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB236,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB240,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB241,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB241,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB241,espèce:Micrococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB243,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB243,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB245,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB245,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB247,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB247,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB248,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB249,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB249,espèce:Klebsiella spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB250,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB252,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB252,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB253,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB253,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB254,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB254,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB256,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB257,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB257,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB260,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB260,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB261,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB261,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB265,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB265,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB268,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB268,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB270,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB270,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB272,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:CB272,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:CB37,groupe:CB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E06,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E06,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E06,espèce:Micrococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E1,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E1,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E10,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E10,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E11,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E11,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E12,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E12,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E13,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E13,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E16,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E16,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E16,espèce:Hafnia alvei,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E16',groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E16',parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E2,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E2,espèce:Hafnia alvei,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E2,espèce:Micrococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E20,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E20,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E21,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E21,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E23,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E23,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E23,espèce:Serratia spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E3,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E4,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E4,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E60,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E60,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E60,espèce:Hafnia alvei,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E7,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E7,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:E7,espèce:Hafnia alvei,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:E8,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:E9,groupe:E,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M02,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M03,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M07,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M07,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M08,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M08,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M100,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M100,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M11,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M14,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M14,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M14,espèce:Serratia spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M14,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M19,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M21,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M21,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M24,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M24,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M27,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M27,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M32,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M33,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M33,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M34,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M34,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M35,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M35,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M40,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M42,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M42,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M43,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M43,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M44,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M44,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M46,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M48,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M48,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M48,levure:Candida spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M50,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M50,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M51,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M57,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M58,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M58,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M59,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M59,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M59,espèce:Hafnia alvei,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M64,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M68,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M70,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M70,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M71,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M71,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M71,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M72,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M72,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M72,espèce:Escherichia coli,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M72,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M73,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M74,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M74,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M75,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M75,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M78,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M78,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M80,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M81,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M83,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M83,espèce:Micrococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M85,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M85,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M85,espèce:Aeromonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M86,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M87,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M94,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M96,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M96,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,parasite:S. haematobium,infecté par — charge non comptée,observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:M97,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,groupe:M,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA03,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA03,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA06,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA07,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA1,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA1,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA13,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA13,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA14,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA14,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA14B,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA19,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA20,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA22,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA24,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA24,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA25,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA25,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA31,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA31,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA35,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA35,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA36,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA36,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA38,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA38,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA44,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA44,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA50,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA50,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA51,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA51,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA62,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA62,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA64,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA64,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA70,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA70,espèce:Serratia spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,levure:Candida spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA75,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA75,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA75,espèce:Pantoea spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA78,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA82,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA82,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA85,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA85,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA86,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA86,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA87,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA88,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA88,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA88,espèce:Aeromonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA89,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA89,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA92,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA92,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA93,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA93,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SA97,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA97,espèce:Streptococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SA98,groupe:SA,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX010,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX010,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX012,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX012,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX013,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX013,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX016,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX016,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX02,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX02,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX03,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX04,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX06,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX06,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX08,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX08,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SAX09,groupe:SAX,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX09,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB03,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB03,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB05,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB05,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB12,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB12,espèce:Providencia spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB14,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB19,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB19,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB22,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB22,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB29,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB36,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB38,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB38,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB38,levure:Candida albicans,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB40,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB40,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB42,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB43,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB43,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB45,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB47,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB47,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB52,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB53,espèce:Enterobacter spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB54,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB54,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB54,espèce:Staphylococcus epidermidis,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB55,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB55,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB59,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB59,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB61,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB61,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB63,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB63,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB64,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB64,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB65,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB65,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB67,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB67,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB69,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB69,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB70,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB70,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB71,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB71,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB72,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB72,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB72,espèce:Streptococcus spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB73,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB73,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB74,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB74,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB75,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB80,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB85,espèce:Staphylococcus saprophyticus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB87,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB87,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB88,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB88,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB88,espèce:Pseudomonas spp,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB89,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB89,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB90,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB90,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB94,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB94,espèce:Staphylococcus aureus,porte,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB95,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB95,parasite:S. haematobium,infecté par — charge légère (< 50),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:SB98,groupe:SB,scolarisé dans,observé,Mesuré dans data_nettoye.xlsx
+enfant:SB98,parasite:S. haematobium,infecté par — charge lourde (≥ 50 œufs/10 mL),observé,Mesuré dans data_nettoye.xlsx ; seuil OMS
+enfant:A021,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,antibiotique:amikacine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,antibiotique:amikacine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,antibiotique:amikacine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,antibiotique:amikacine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A021,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,antibiotique:rifampicine,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,antibiotique:rifampicine,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A021,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A021,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A047,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B17,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B24,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B39,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B42,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B51,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B52,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B56,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:B67,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C03,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C04,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C06,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C10,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C17,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C20,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C24,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C31,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C34,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C38,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C42,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C46,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C48,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C52,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C55,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C56,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C57,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C61,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C63,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C69,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C70,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C73,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C78,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C87,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:C90,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA278,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA279,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA298,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA301,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA302,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA304,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA305,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA309,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA313,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA314,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA324,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA330,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA337,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA348,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB202,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB212,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB217,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB233,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB236,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB240,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB247,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB250,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB256,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB260,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB265,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB270,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M01,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M03,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M08,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M12,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M18,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M19,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M20,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M27,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M29,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M32,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M35,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M46,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M56,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M64,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M65,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M68,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M73,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M78,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M81,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M86,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M95,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M97,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M99,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA07,antibiotique:oxacilline,souche sensible à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA20,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA25,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA78,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB14,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB74,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB94,antibiotique:oxacilline,souche résistante à (Staphylococcus aureus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,antibiotique:amikacine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,antibiotique:amikacine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,antibiotique:amikacine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,antibiotique:amikacine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,antibiotique:rifampicine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,antibiotique:rifampicine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,antibiotique:novobiocine,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,antibiotique:novobiocine,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,antibiotique:nitrofurantoïne,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,antibiotique:nitrofurantoïne,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,"antibiotique:PRL (bêta-lactamine, identité à confirmer)",souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:A011,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA293,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA299,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA300,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA315,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA352,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA356,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CA358,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB195,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB211,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB248,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:CB254,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E12,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E21,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:E3,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M02,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M40,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M43,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:M98,antibiotique:oxacilline,souche sensible à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA13,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA22,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SA70,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX013,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SAX04,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB29,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB35,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB42,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB53,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB75,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+enfant:SB85,antibiotique:oxacilline,souche résistante à (Staphylococcus saprophyticus),observé,Mesuré dans data_nettoye.xlsx
+espèce:Staphylococcus aureus,caractère:coagulase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus aureus,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus aureus,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus aureus,caractère:hémolysine,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus aureus,caractère:Gram positif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus aureus,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Staphylococcus saprophyticus,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus saprophyticus,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus saprophyticus,caractère:Gram positif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus saprophyticus,caractère:résistance intrinsèque à la novobiocine,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus saprophyticus,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Staphylococcus epidermidis,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus epidermidis,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Staphylococcus epidermidis,caractère:Gram positif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Escherichia coli,caractère:fimbriae de type 1 (FimH),possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Escherichia coli,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Escherichia coli,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Escherichia coli,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Klebsiella spp,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Klebsiella spp,caractère:capsule,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Klebsiella spp,caractère:fimbriae de type 1 (FimH),possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Klebsiella spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Klebsiella spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Proteus spp,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Proteus spp,caractère:essaimage,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Proteus spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Proteus spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Proteus spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Providencia spp,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Providencia spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Providencia spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Providencia spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Pseudomonas spp,caractère:oxydase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pseudomonas spp,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pseudomonas spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pseudomonas spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pseudomonas spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Enterobacter spp,caractère:uréase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Enterobacter spp,caractère:fimbriae de type 1 (FimH),possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Enterobacter spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Enterobacter spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Serratia spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Serratia spp,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Serratia spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Serratia spp,statut:uropathogène reconnu,a le statut,supposé,Moreland R. B. et al. (2023) Front Urol 3
+espèce:Micrococcus spp,caractère:Gram positif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Streptococcus spp,caractère:capsule,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Streptococcus spp,caractère:hémolysine,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Streptococcus spp,caractère:Gram positif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Acinetobacter,caractère:biofilm,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Acinetobacter,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Aeromonas spp,caractère:oxydase,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Aeromonas spp,caractère:hémolysine,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Aeromonas spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Aeromonas spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Hafnia alvei,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Hafnia alvei,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pantoea spp,caractère:mobilité,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+espèce:Pantoea spp,caractère:Gram négatif,possède,supposé,Caractère d'espèce de référence (microbiologie médicale) — non mesuré sur ces souches
+antibiotique:oxacilline,classe:pénicilline M,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:pénicilline M,cible:protéines liant la pénicilline,attaque,supposé,EUCAST / pharmacologie de référence
+cible:protéines liant la pénicilline,processus:paroi,intervient dans,supposé,EUCAST / pharmacologie de référence
+"antibiotique:PRL (bêta-lactamine, identité à confirmer)",classe:bêta-lactamine,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:bêta-lactamine,cible:protéines liant la pénicilline,attaque,supposé,EUCAST / pharmacologie de référence
+cible:protéines liant la pénicilline,processus:paroi,intervient dans,supposé,EUCAST / pharmacologie de référence
+antibiotique:amikacine,classe:aminoside,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:aminoside,cible:ribosome 30S,attaque,supposé,EUCAST / pharmacologie de référence
+cible:ribosome 30S,processus:traduction,intervient dans,supposé,EUCAST / pharmacologie de référence
+antibiotique:rifampicine,classe:rifamycine,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:rifamycine,cible:ARN polymérase bêta,attaque,supposé,EUCAST / pharmacologie de référence
+cible:ARN polymérase bêta,processus:transcription,intervient dans,supposé,EUCAST / pharmacologie de référence
+antibiotique:nitrofurantoïne,classe:nitrofurane,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:nitrofurane,cible:cibles multiples,attaque,supposé,EUCAST / pharmacologie de référence
+cible:cibles multiples,processus:plusieurs processus,intervient dans,supposé,EUCAST / pharmacologie de référence
+antibiotique:novobiocine,classe:aminocoumarine,appartient à la classe,supposé,EUCAST / pharmacologie de référence
+classe:aminocoumarine,cible:ADN gyrase B,attaque,supposé,EUCAST / pharmacologie de référence
+cible:ADN gyrase B,processus:réplication,intervient dans,supposé,EUCAST / pharmacologie de référence
+mécanisme:PLP2a (gène mecA),classe:pénicilline M,neutralise,supposé,CDC — faible affinité pour toutes les bêta-lactamines
+mécanisme:PLP2a (gène mecA),classe:bêta-lactamine,neutralise,supposé,CDC — faible affinité pour toutes les bêta-lactamines
+mécanisme:pénicillinase (blaZ),classe:bêta-lactamine,neutralise,supposé,Hydrolyse du cycle bêta-lactame
+mécanisme:mutation rpoB,classe:rifamycine,neutralise,supposé,Mutation de la cible de la rifampicine
+mécanisme:enzyme modifiant l'aminoside,classe:aminoside,neutralise,supposé,"Acétyl-, phospho- ou nucléotidyl-transférases"
+parasite:S. haematobium,mécanisme hôte:œufs dans la paroi vésicale,dépose,supposé,OMS — cycle parasitaire établi
+mécanisme hôte:œufs dans la paroi vésicale,mécanisme hôte:uroplakines et jonctions serrées réprimées,réprime,supposé,Ray D. et al. (2012) PLoS Negl Trop Dis 6(11):e1912 — MODÈLE MURIN
+mécanisme hôte:uroplakines et jonctions serrées réprimées,mécanisme hôte:barrière urothéliale fragilisée,compromet,supposé,Ray D. et al. (2012)
+parasite:S. haematobium,mécanisme hôte:hématurie,provoque,supposé,OMS — signe cardinal
+mécanisme hôte:barrière urothéliale fragilisée,statut:colonisation bactérienne,favoriserait,hypothèse,AUCUNE SOURCE — jamais mesuré conjointement chez l'humain
+mécanisme hôte:hématurie,statut:colonisation bactérienne,favoriserait,hypothèse,AUCUNE SOURCE — hématurie non quantifiée ici

@@ -1,0 +1,4 @@
+Modèle de graphe,Référence classique,Δ AUC,t corrigé,p (Nadeau-Bengio),p permutation des groupes (exploratoire)
+GCN,Régression logistique,-0.05468856801093647,-1.3729586446553792,0.20701515322918929,0.046875
+GraphSAGE,Régression logistique,-0.053902933891968985,-1.644785732244323,0.1386343782617696,0.03125
+GAT,Régression logistique,-0.01238294072723889,-0.3188224589515705,0.7580262060363947,0.75

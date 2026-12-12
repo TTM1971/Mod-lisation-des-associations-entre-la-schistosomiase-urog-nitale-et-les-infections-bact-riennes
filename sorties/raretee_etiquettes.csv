@@ -1,0 +1,145 @@
+Jeu,part_etiquettes,Modèle,Type,AUC,plis
+ESPEN Nigeria,0.05,Régression logistique,classique,0.5627008401379398,4
+ESPEN Nigeria,0.05,Forêt aléatoire,classique,0.47775616300596324,4
+ESPEN Nigeria,0.05,Régression + prévalence du groupe,classique,0.5115755707125319,4
+ESPEN Nigeria,0.05,GCN,graphe,0.5529810887573474,4
+ESPEN Nigeria,0.05,GraphSAGE,graphe,0.5168807704872428,4
+ESPEN Nigeria,0.05,GAT,graphe,0.597954898663531,4
+ESPEN Nigeria,0.1,Régression logistique,classique,0.5952960233863809,4
+ESPEN Nigeria,0.1,Forêt aléatoire,classique,0.48135230619964753,4
+ESPEN Nigeria,0.1,Régression + prévalence du groupe,classique,0.5626240292045281,4
+ESPEN Nigeria,0.1,GCN,graphe,0.5482874928082765,4
+ESPEN Nigeria,0.1,GraphSAGE,graphe,0.49109115495090516,4
+ESPEN Nigeria,0.1,GAT,graphe,0.5462162845773972,4
+ESPEN Nigeria,0.3,Régression logistique,classique,0.5955404429472961,4
+ESPEN Nigeria,0.3,Forêt aléatoire,classique,0.5546711777286137,4
+ESPEN Nigeria,0.3,Régression + prévalence du groupe,classique,0.5612065610652269,4
+ESPEN Nigeria,0.3,GCN,graphe,0.5906672063378167,4
+ESPEN Nigeria,0.3,GraphSAGE,graphe,0.5513688929511753,4
+ESPEN Nigeria,0.3,GAT,graphe,0.5894287176820776,4
+ESPEN Nigeria,1.0,Régression logistique,classique,0.5794684476839639,4
+ESPEN Nigeria,1.0,Forêt aléatoire,classique,0.6122676850529749,4
+ESPEN Nigeria,1.0,Régression + prévalence du groupe,classique,0.5258582503944782,4
+ESPEN Nigeria,1.0,GCN,graphe,0.5721353802165711,4
+ESPEN Nigeria,1.0,GraphSAGE,graphe,0.53093671471343,4
+ESPEN Nigeria,1.0,GAT,graphe,0.5320456827840978,4
+ESPEN districts,0.05,Régression logistique,classique,0.6297998297998298,3
+ESPEN districts,0.05,Forêt aléatoire,classique,0.6661421911421911,3
+ESPEN districts,0.05,Régression + prévalence du groupe,classique,0.6322233322233323,3
+ESPEN districts,0.05,GCN,graphe,0.5126077626077626,3
+ESPEN districts,0.05,GraphSAGE,graphe,0.5471139971139971,3
+ESPEN districts,0.05,GAT,graphe,0.5691641691641692,3
+ESPEN districts,0.1,Régression logistique,classique,0.551961001961002,3
+ESPEN districts,0.1,Forêt aléatoire,classique,0.6192538942538942,3
+ESPEN districts,0.1,Régression + prévalence du groupe,classique,0.5399063899063898,3
+ESPEN districts,0.1,GCN,graphe,0.5966200466200466,3
+ESPEN districts,0.1,GraphSAGE,graphe,0.58001998001998,3
+ESPEN districts,0.1,GAT,graphe,0.6254079254079254,3
+ESPEN districts,0.3,Régression logistique,classique,0.6123265623265624,3
+ESPEN districts,0.3,Forêt aléatoire,classique,0.5241480741480741,3
+ESPEN districts,0.3,Régression + prévalence du groupe,classique,0.5902967402967403,3
+ESPEN districts,0.3,GCN,graphe,0.6498297998297998,3
+ESPEN districts,0.3,GraphSAGE,graphe,0.6389129389129389,3
+ESPEN districts,0.3,GAT,graphe,0.5962981462981464,3
+ESPEN districts,1.0,Régression logistique,classique,0.6439171939171939,3
+ESPEN districts,1.0,Forêt aléatoire,classique,0.7775058275058274,3
+ESPEN districts,1.0,Régression + prévalence du groupe,classique,0.6431087431087431,3
+ESPEN districts,1.0,GCN,graphe,0.7064361564361565,3
+ESPEN districts,1.0,GraphSAGE,graphe,0.6425796425796427,3
+ESPEN districts,1.0,GAT,graphe,0.6515947015947016,3
+Mbita (Kenya),0.05,Régression logistique,classique,0.5598407934581388,5
+Mbita (Kenya),0.05,Forêt aléatoire,classique,0.4946534632353069,5
+Mbita (Kenya),0.05,Régression + prévalence du groupe,classique,0.5742680416975352,5
+Mbita (Kenya),0.05,GCN,graphe,0.5,5
+Mbita (Kenya),0.05,GraphSAGE,graphe,0.6331887256576101,5
+Mbita (Kenya),0.05,GAT,graphe,0.4944521532692668,5
+Mbita (Kenya),0.1,Régression logistique,classique,0.5790558900745925,5
+Mbita (Kenya),0.1,Forêt aléatoire,classique,0.6079753462972596,5
+Mbita (Kenya),0.1,Régression + prévalence du groupe,classique,0.5818738145153239,5
+Mbita (Kenya),0.1,GCN,graphe,0.5,5
+Mbita (Kenya),0.1,GraphSAGE,graphe,0.6143192791552606,5
+Mbita (Kenya),0.1,GAT,graphe,0.3370461627513928,5
+Mbita (Kenya),0.3,Régression logistique,classique,0.6331048682152621,5
+Mbita (Kenya),0.3,Forêt aléatoire,classique,0.512376345300708,5
+Mbita (Kenya),0.3,Régression + prévalence du groupe,classique,0.6526220819343959,5
+Mbita (Kenya),0.3,GCN,graphe,0.5,5
+Mbita (Kenya),0.3,GraphSAGE,graphe,0.6769785163467719,5
+Mbita (Kenya),0.3,GAT,graphe,0.4336875022987237,5
+Mbita (Kenya),1.0,Régression logistique,classique,0.6249684317362239,5
+Mbita (Kenya),1.0,Forêt aléatoire,classique,0.4800211920437011,5
+Mbita (Kenya),1.0,Régression + prévalence du groupe,classique,0.6459100634185043,5
+Mbita (Kenya),1.0,GCN,graphe,0.5,5
+Mbita (Kenya),1.0,GraphSAGE,graphe,0.6294764575659975,5
+Mbita (Kenya),1.0,GAT,graphe,0.4601136681676238,5
+Burkina Faso,0.05,Régression logistique,classique,0.8239557949703379,5
+Burkina Faso,0.05,Forêt aléatoire,classique,0.7648632699394472,5
+Burkina Faso,0.05,Régression + prévalence du groupe,classique,0.8337876615161932,5
+Burkina Faso,0.05,GCN,graphe,0.5106376666193149,5
+Burkina Faso,0.05,GraphSAGE,graphe,0.749100034937985,5
+Burkina Faso,0.05,GAT,graphe,0.5650107065567591,5
+Burkina Faso,0.1,Régression logistique,classique,0.8609526535911577,5
+Burkina Faso,0.1,Forêt aléatoire,classique,0.8213632868965279,5
+Burkina Faso,0.1,Régression + prévalence du groupe,classique,0.8808178799937803,5
+Burkina Faso,0.1,GCN,graphe,0.5664814261576727,5
+Burkina Faso,0.1,GraphSAGE,graphe,0.7890894551593997,5
+Burkina Faso,0.1,GAT,graphe,0.47232545005051935,5
+Burkina Faso,0.3,Régression logistique,classique,0.8315495604276768,5
+Burkina Faso,0.3,Forêt aléatoire,classique,0.860451936594596,5
+Burkina Faso,0.3,Régression + prévalence du groupe,classique,0.8670849922477346,5
+Burkina Faso,0.3,GCN,graphe,0.6522433869784978,5
+Burkina Faso,0.3,GraphSAGE,graphe,0.8041274374203737,5
+Burkina Faso,0.3,GAT,graphe,0.6617692114125632,5
+Burkina Faso,1.0,Régression logistique,classique,0.8566023673364395,5
+Burkina Faso,1.0,Forêt aléatoire,classique,0.9000906211986545,5
+Burkina Faso,1.0,Régression + prévalence du groupe,classique,0.8729921528709618,5
+Burkina Faso,1.0,GCN,graphe,0.6217507317940143,5
+Burkina Faso,1.0,GraphSAGE,graphe,0.8719260804059973,5
+Burkina Faso,1.0,GAT,graphe,0.7543243963119309,5
+DDNTD multi-pays,0.05,Régression logistique,classique,0.51875,1
+DDNTD multi-pays,0.05,Forêt aléatoire,classique,0.825,1
+DDNTD multi-pays,0.05,Régression + prévalence du groupe,classique,0.525,1
+DDNTD multi-pays,0.05,GCN,graphe,0.5,1
+DDNTD multi-pays,0.05,GraphSAGE,graphe,0.440625,1
+DDNTD multi-pays,0.05,GAT,graphe,0.6749999999999999,1
+DDNTD multi-pays,0.1,Régression logistique,classique,0.475,1
+DDNTD multi-pays,0.1,Forêt aléatoire,classique,0.825,1
+DDNTD multi-pays,0.1,Régression + prévalence du groupe,classique,0.46875,1
+DDNTD multi-pays,0.1,GCN,graphe,0.5,1
+DDNTD multi-pays,0.1,GraphSAGE,graphe,0.5,1
+DDNTD multi-pays,0.1,GAT,graphe,0.47500000000000003,1
+DDNTD multi-pays,0.3,Régression logistique,classique,0.5,1
+DDNTD multi-pays,0.3,Forêt aléatoire,classique,0.825,1
+DDNTD multi-pays,0.3,Régression + prévalence du groupe,classique,0.5,1
+DDNTD multi-pays,0.3,GCN,graphe,0.5,1
+DDNTD multi-pays,0.3,GraphSAGE,graphe,0.5,1
+DDNTD multi-pays,0.3,GAT,graphe,0.375,1
+DDNTD multi-pays,1.0,Régression logistique,classique,0.5,1
+DDNTD multi-pays,1.0,Forêt aléatoire,classique,0.76875,1
+DDNTD multi-pays,1.0,Régression + prévalence du groupe,classique,0.5,1
+DDNTD multi-pays,1.0,GCN,graphe,0.5,1
+DDNTD multi-pays,1.0,GraphSAGE,graphe,0.5125000000000001,1
+DDNTD multi-pays,1.0,GAT,graphe,0.609375,1
+Nos données,0.05,Régression logistique,classique,0.44103998308065623,3
+Nos données,0.05,Forêt aléatoire,classique,0.41128253077762195,3
+Nos données,0.05,Régression + prévalence du groupe,classique,0.4662854248758877,3
+Nos données,0.05,GCN,graphe,0.5,3
+Nos données,0.05,GraphSAGE,graphe,0.36696776419777827,3
+Nos données,0.05,GAT,graphe,0.49396502593557284,3
+Nos données,0.1,Régression logistique,classique,0.5344374318217237,3
+Nos données,0.1,Forêt aléatoire,classique,0.5529703466239231,3
+Nos données,0.1,Régression + prévalence du groupe,classique,0.5455485429328347,3
+Nos données,0.1,GCN,graphe,0.5,3
+Nos données,0.1,GraphSAGE,graphe,0.5761177897994169,3
+Nos données,0.1,GAT,graphe,0.46460562345555334,3
+Nos données,0.3,Régression logistique,classique,0.5041348872414791,3
+Nos données,0.3,Forêt aléatoire,classique,0.42838119726619023,3
+Nos données,0.3,Régression + prévalence du groupe,classique,0.5115802889645807,3
+Nos données,0.3,GCN,graphe,0.5,3
+Nos données,0.3,GraphSAGE,graphe,0.5455993009639574,3
+Nos données,0.3,GAT,graphe,0.4853135644159487,3
+Nos données,1.0,Régression logistique,classique,0.4952956432689953,3
+Nos données,1.0,Forêt aléatoire,classique,0.49523865179545407,3
+Nos données,1.0,Régression + prévalence du groupe,classique,0.5614215588058505,3
+Nos données,1.0,GCN,graphe,0.5,3
+Nos données,1.0,GraphSAGE,graphe,0.5259824350497563,3
+Nos données,1.0,GAT,graphe,0.45986063803735616,3

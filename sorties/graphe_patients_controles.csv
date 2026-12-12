@@ -1,0 +1,5 @@
+contrôle,résultat
+le graphe est construit sans les étiquettes,réussi
+modifier les étiquettes ne change pas le graphe,réussi
+aucune auto-connexion dans la matrice d'adjacence,réussi
+matrice d'adjacence symétrique,réussi

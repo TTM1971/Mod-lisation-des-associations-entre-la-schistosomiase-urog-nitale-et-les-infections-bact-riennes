@@ -1,0 +1,109 @@
+Bloc,Question,Résultat,Fichier source,Produit le
+Associations mesurées,Schistosomiase → Culture bactérienne positive,rapport de prévalence = 0.896 ; q = 0.597 ; non significatif (n = 324),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Charge parasitaire lourde → Culture bactérienne positive,rapport de prévalence = 0.873 ; q = 0.597 ; non significatif (n = 210),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Charge parasitaire (continue) → Culture bactérienne positive,rho de Spearman = -0.075 ; q = 0.504 ; non significatif (n = 210),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Schistosomiase → Portage de S. aureus,rapport de prévalence = 0.928 ; q = 0.781 ; non significatif (n = 324),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Charge parasitaire (continue) → Nombre de résistances,rho de Spearman = -0.032 ; q = 0.781 ; non significatif (n = 77),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Groupe scolaire → Culture bactérienne positive,V de Cramér = 0.451 ; q = 3.04e-10 ; significatif (n = 324),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Groupe scolaire → Portage de S. aureus,V de Cramér = 0.490 ; q = 1.91e-12 ; significatif (n = 324),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Groupe scolaire → Profil d'antibiogramme identique,écart de concordance = 0.109 ; q = 2.2e-19 ; significatif (n = 121),associations_mesurees.csv,2026-12-09 11:08
+Associations mesurées,Sexe masculin → Culture bactérienne positive,rapport de prévalence = 0.502 ; q = 5.17e-09 ; significatif (n = 324),associations_mesurees.csv,2026-12-09 11:08
+Question A,schistosomiase (positive/négative) ← variables bactériennes seules (régression log.),AUC = 0.593 [0.510–0.679] ; p = 0.040 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question A,schistosomiase (positive/négative) ← variables bactériennes seules (forêt aléatoire),AUC = 0.558 [0.500–0.607] ; p = 0.130 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question A,schistosomiase (positive/négative) ← bactéries + âge + sexe (régression log.),AUC = 0.554 [0.447–0.668] ; p = 0.250 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question A,"charge lourde, parmi les parasités ← variables bactériennes seules (régression log.)",AUC = 0.410 [0.331–0.485] ; p = 0.990 ; 9 plis,trois_questions.csv,2026-12-09 11:42
+Question A,"charge lourde, parmi les parasités ← variables bactériennes seules (forêt aléatoire)",AUC = 0.393 [0.303–0.481] ; p = 0.990 ; 9 plis,trois_questions.csv,2026-12-09 11:42
+Question A,"charge lourde, parmi les parasités ← bactéries + âge + sexe (régression log.)",AUC = 0.406 [0.293–0.518] ; p = 0.960 ; 9 plis,trois_questions.csv,2026-12-09 11:42
+Question B,culture bactérienne positive ← parasite seul (statut + charge) (régression log.),AUC = 0.499 [0.401–0.591] ; p = 0.520 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question B,culture bactérienne positive ← âge + sexe seuls (régression log.),AUC = 0.651 [0.538–0.744] ; p = 0.010 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question B,culture bactérienne positive ← parasite + âge + sexe (régression log.),AUC = 0.646 [0.557–0.727] ; p = 0.010 ; 10 plis,trois_questions.csv,2026-12-09 11:42
+Question B,portage de S. aureus ← parasite seul (statut + charge) (régression log.),AUC = 0.464 [0.397–0.520] ; p = 0.730 ; 8 plis,trois_questions.csv,2026-12-09 11:42
+Question B,portage de S. aureus ← âge + sexe seuls (régression log.),AUC = 0.620 [0.496–0.755] ; p = 0.010 ; 8 plis,trois_questions.csv,2026-12-09 11:42
+Question B,portage de S. aureus ← parasite + âge + sexe (régression log.),AUC = 0.598 [0.501–0.722] ; p = 0.060 ; 8 plis,trois_questions.csv,2026-12-09 11:42
+Question C,Arêtes directes parasite ↔ bactérie (16 paires),corrélation partielle maximale = 0.053 ; plus petit q = 0.621 ; 0 arête significative après BH,aretes_schisto_bacteries.csv,2026-12-09 11:42
+Graphe d'affections (tirage unique),GCN — graphe corrélation partielle,AUC = 0.782 ± 0.103 ; Δ = +0.009 ; p = 0.763,graphe_affections_resultats_corrige.csv,2026-12-09 11:44
+Graphe d'affections (tirage unique),Régression logistique (sans graphe),AUC = 0.774 ± 0.112,graphe_affections_resultats_corrige.csv,2026-12-09 11:44
+Graphe d'affections (tirage unique),GCN — graphe co-occurrence,AUC = 0.726 ± 0.155 ; Δ = -0.048 ; p = 0.321,graphe_affections_resultats_corrige.csv,2026-12-09 11:44
+Graphe d'affections (tirage unique),GCN — graphe seuil sur le phi,AUC = 0.697 ± 0.113 ; Δ = -0.077 ; p = 0.099,graphe_affections_resultats_corrige.csv,2026-12-09 11:44
+Graphe d'affections (tirage unique),Prévalence seule (sans graphe),AUC = 0.500 ± 0.000,graphe_affections_resultats_corrige.csv,2026-12-09 11:44
+Ablation ciblée — toutes affections,régression logistique (sans graphe),AUC = 0.751 ± 0.045 [0.668–0.815] sur 10 tirages,exp2_exp4_global.csv,2026-12-09 12:03
+Ablation ciblée — toutes affections,témoin : autant d'arêtes bactériennes retirées au hasard,AUC = 0.739 ± 0.044 [0.653–0.800] sur 10 tirages,exp2_exp4_global.csv,2026-12-09 12:03
+Ablation ciblée — toutes affections,graphe complet,AUC = 0.739 ± 0.043 [0.652–0.800] sur 10 tirages,exp2_exp4_global.csv,2026-12-09 12:03
+Ablation ciblée — toutes affections,sans arêtes schisto ↔ bactéries,AUC = 0.737 ± 0.041 [0.650–0.788] sur 10 tirages,exp2_exp4_global.csv,2026-12-09 12:03
+Ablation ciblée — toutes affections,aucune arête (borne mécanique),AUC = 0.500 ± 0.000 [0.499–0.500] sur 10 tirages,exp2_exp4_global.csv,2026-12-09 12:03
+Ablation ciblée — affections parasitaires,graphe complet,AUC = 0.612 ± 0.047 [0.526–0.660] sur 10 tirages,exp2_exp4_parasitaire.csv,2026-12-09 12:03
+Ablation ciblée — affections parasitaires,témoin : autant d'arêtes bactériennes retirées au hasard,AUC = 0.610 ± 0.049 [0.518–0.658] sur 10 tirages,exp2_exp4_parasitaire.csv,2026-12-09 12:03
+Ablation ciblée — affections parasitaires,sans arêtes schisto ↔ bactéries,AUC = 0.604 ± 0.040 [0.525–0.653] sur 10 tirages,exp2_exp4_parasitaire.csv,2026-12-09 12:03
+Ablation ciblée — affections parasitaires,régression logistique (sans graphe),AUC = 0.578 ± 0.062 [0.454–0.677] sur 10 tirages,exp2_exp4_parasitaire.csv,2026-12-09 12:03
+Ablation ciblée — affections parasitaires,aucune arête (borne mécanique),AUC = 0.500 ± 0.001 [0.496–0.500] sur 10 tirages,exp2_exp4_parasitaire.csv,2026-12-09 12:03
+Épidémiologie ajustée,"Schistosomiase positive (ajustée âge, sexe)","PR ajusté = 0.966 [0.759–1.230] ; p exploratoire = 0.781 ; 323 observations, 10 groupes",pr_ajuste_groupes.csv,2026-12-09 12:04
+Épidémiologie ajustée,Âge (+1 année),"PR ajusté = 1.070 [1.010–1.133] ; p exploratoire = 0.022 ; 323 observations, 10 groupes",pr_ajuste_groupes.csv,2026-12-09 12:04
+Épidémiologie ajustée,Sexe masculin (réf. féminin),"PR ajusté = 0.499 [0.350–0.710] ; p exploratoire = 0.000 ; 323 observations, 10 groupes",pr_ajuste_groupes.csv,2026-12-09 12:04
+Prédiction bactérienne — enfants parasités (validation par groupe),Régression logistique,AUC moyenne = 0.668 ± 0.162 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Prédiction bactérienne — enfants parasités (validation par groupe),GAT,AUC moyenne = 0.655 ± 0.228 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Prédiction bactérienne — enfants parasités (validation par groupe),Forêt aléatoire,AUC moyenne = 0.631 ± 0.193 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Prédiction bactérienne — enfants parasités (validation par groupe),GraphSAGE,AUC moyenne = 0.614 ± 0.190 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Prédiction bactérienne — enfants parasités (validation par groupe),GCN,AUC moyenne = 0.613 ± 0.214 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Prédiction bactérienne — enfants parasités (validation par groupe),MLP,AUC moyenne = 0.530 ± 0.157 ; 9 groupes évalués,gnn_patients.csv,2026-12-09 18:29
+Comparaison prédéfinie — enfants parasités,GCN,référence = Régression logistique ; Δ AUC = -0.055 ; p exploratoire = 0.207,gnn_patients_tests.csv,2026-12-09 18:29
+Comparaison prédéfinie — enfants parasités,GraphSAGE,référence = Régression logistique ; Δ AUC = -0.054 ; p exploratoire = 0.139,gnn_patients_tests.csv,2026-12-09 18:29
+Comparaison prédéfinie — enfants parasités,GAT,référence = Régression logistique ; Δ AUC = -0.012 ; p exploratoire = 0.758,gnn_patients_tests.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : Accuracy,moyenne par groupe = 0.648,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : Balanced accuracy,moyenne par groupe = 0.638,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : Précision,moyenne par groupe = 0.594,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : Sensibilité,moyenne par groupe = 0.654,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : Spécificité,moyenne par groupe = 0.622,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : F1,moyenne par groupe = 0.588,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Régression logistique : ROC-AUC,moyenne par groupe = 0.668,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : Accuracy,moyenne par groupe = 0.596,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : Balanced accuracy,moyenne par groupe = 0.603,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : Précision,moyenne par groupe = 0.560,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : Sensibilité,moyenne par groupe = 0.640,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : Spécificité,moyenne par groupe = 0.565,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : F1,moyenne par groupe = 0.546,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,Forêt aléatoire : ROC-AUC,moyenne par groupe = 0.631,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : Accuracy,moyenne par groupe = 0.547,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : Balanced accuracy,moyenne par groupe = 0.569,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : Précision,moyenne par groupe = 0.532,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : Sensibilité,moyenne par groupe = 0.587,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : Spécificité,moyenne par groupe = 0.551,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : F1,moyenne par groupe = 0.512,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,MLP : ROC-AUC,moyenne par groupe = 0.530,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : Accuracy,moyenne par groupe = 0.628,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : Balanced accuracy,moyenne par groupe = 0.626,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : Précision,moyenne par groupe = 0.608,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : Sensibilité,moyenne par groupe = 0.659,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : Spécificité,moyenne par groupe = 0.593,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : F1,moyenne par groupe = 0.554,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GCN : ROC-AUC,moyenne par groupe = 0.613,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : Accuracy,moyenne par groupe = 0.617,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : Balanced accuracy,moyenne par groupe = 0.590,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : Précision,moyenne par groupe = 0.558,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : Sensibilité,moyenne par groupe = 0.582,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : Spécificité,moyenne par groupe = 0.597,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : F1,moyenne par groupe = 0.517,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GraphSAGE : ROC-AUC,moyenne par groupe = 0.614,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : Accuracy,moyenne par groupe = 0.604,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : Balanced accuracy,moyenne par groupe = 0.630,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : Précision,moyenne par groupe = 0.426,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : Sensibilité,moyenne par groupe = 0.456,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : Spécificité,moyenne par groupe = 0.804,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : F1,moyenne par groupe = 0.406,gnn_patients_metriques.csv,2026-12-09 18:29
+Métriques complémentaires — enfants parasités,GAT : ROC-AUC,moyenne par groupe = 0.655,gnn_patients_metriques.csv,2026-12-09 18:29
+Validation externe de la chaîne,ESPEN Nigeria,meilleur modèle Forêt aléatoire : AUC = 0.671 ; p = 0.016 (n = 4162),signature_tous_jeux.csv,2026-12-09 13:23
+Validation externe de la chaîne,ESPEN districts,meilleur modèle Forêt aléatoire : AUC = 0.735 ; p = 0.016 (n = 758),signature_tous_jeux.csv,2026-12-09 13:23
+Validation externe de la chaîne,Mbita (Kenya),meilleur modèle Régression logistique : AUC = 0.694 ; p = 0.016 (n = 3426),signature_tous_jeux.csv,2026-12-09 13:23
+Validation externe de la chaîne,Burkina Faso,meilleur modèle Forêt aléatoire : AUC = 0.876 ; p = 0.016 (n = 1222),signature_tous_jeux.csv,2026-12-09 13:23
+Validation externe de la chaîne,Nos données,meilleur modèle Régression logistique : AUC = 0.623 ; p = 0.066 (n = 323),signature_tous_jeux.csv,2026-12-09 13:23
+Graphe contre classique,ESPEN Nigeria,GAT vs Régression logistique (0.582) : Δ = +0.017 ; p exploratoire = 0.747 ; le graphe l'emporte : non,synthese_comparaison.csv,2026-12-09 21:02
+Graphe contre classique,ESPEN districts,GAT vs Régression logistique (0.539) : Δ = +0.121 ; p exploratoire = 0.045 ; le graphe l'emporte : oui,synthese_comparaison.csv,2026-12-09 21:02
+Graphe contre classique,Mbita (Kenya),GAT vs Régression logistique (0.598) : Δ = -0.170 ; p exploratoire = 0.020 ; le graphe l'emporte : non,synthese_comparaison.csv,2026-12-09 21:02
+Graphe contre classique,Burkina Faso,GAT vs Régression logistique (0.860) : Δ = -0.234 ; p exploratoire = 0.002 ; le graphe l'emporte : non,synthese_comparaison.csv,2026-12-09 21:02
+Graphe contre classique,DDNTD multi-pays,GAT vs Régression logistique (0.360) : Δ = +0.130 ; p exploratoire = 0.746 ; le graphe l'emporte : non,synthese_comparaison.csv,2026-12-09 21:02
+Graphe contre classique,Nos données,GAT vs Régression logistique (0.617) : Δ = -0.092 ; p exploratoire = 0.339 ; le graphe l'emporte : non,synthese_comparaison.csv,2026-12-09 21:02
+Homophilie (k-NN sur les variables),ESPEN Nigeria,homophilie de Lim = 0.333 ; p global = 0.001 ; p intra-groupe = 0.004,comparaison_homophilie.csv,2026-12-09 19:42
+Homophilie (k-NN sur les variables),ESPEN districts,homophilie de Lim = 0.352 ; p global = 0.001 ; p intra-groupe = 0.004,comparaison_homophilie.csv,2026-12-09 19:42
+Homophilie (k-NN sur les variables),Mbita (Kenya),homophilie de Lim = 0.034 ; p global = 0.001 ; p intra-groupe = 0.004,comparaison_homophilie.csv,2026-12-09 19:42
+Homophilie (k-NN sur les variables),Burkina Faso,homophilie de Lim = 0.397 ; p global = 0.001 ; p intra-groupe = 0.004,comparaison_homophilie.csv,2026-12-09 19:42
+Homophilie (k-NN sur les variables),DDNTD multi-pays,homophilie de Lim = 0.405 ; p global = 0.001 ; p intra-groupe = 0.004,comparaison_homophilie.csv,2026-12-09 19:42
+Homophilie (k-NN sur les variables),Nos données,homophilie de Lim = 0.042 ; p global = 0.028 ; p intra-groupe = 0.622,comparaison_homophilie.csv,2026-12-09 19:42

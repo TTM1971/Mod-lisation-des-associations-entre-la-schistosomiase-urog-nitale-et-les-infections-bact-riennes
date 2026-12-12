@@ -1,0 +1,398 @@
+noeud,type,label,degré
+enfant:A011,enfant,A011,9
+groupe:A,groupe,A,28
+parasite:S. haematobium,parasite,S. haematobium,252
+espèce:Staphylococcus saprophyticus,espèce,Staphylococcus saprophyticus,35
+enfant:A012,enfant,A012,2
+enfant:A014,enfant,A014,2
+enfant:A015,enfant,A015,1
+enfant:A018,enfant,A018,2
+enfant:A021,enfant,A021,7
+espèce:Staphylococcus aureus,espèce,Staphylococcus aureus,97
+enfant:A024,enfant,A024,2
+enfant:A025,enfant,A025,2
+enfant:A027,enfant,A027,2
+enfant:A03,enfant,A03,2
+enfant:A030,enfant,A030,2
+enfant:A031,enfant,A031,1
+enfant:A032,enfant,A032,2
+enfant:A035,enfant,A035,1
+enfant:A036,enfant,A036,2
+enfant:A045,enfant,A045,2
+enfant:A047,enfant,A047,8
+enfant:A048,enfant,A048,3
+espèce:Staphylococcus epidermidis,espèce,Staphylococcus epidermidis,15
+enfant:A050,enfant,A050,1
+enfant:A053,enfant,A053,1
+enfant:A055,enfant,A055,1
+enfant:A059,enfant,A059,2
+enfant:A061,enfant,A061,2
+enfant:A062,enfant,A062,1
+enfant:A064,enfant,A064,2
+enfant:A065,enfant,A065,2
+enfant:A066,enfant,A066,2
+enfant:A071,enfant,A071,1
+enfant:B1,enfant,B1,2
+groupe:B,groupe,B,33
+enfant:B12,enfant,B12,2
+enfant:B13,enfant,B13,2
+enfant:B15,enfant,B15,2
+enfant:B16,enfant,B16,2
+enfant:B17,enfant,B17,8
+enfant:B19,enfant,B19,2
+enfant:B20,enfant,B20,1
+enfant:B24,enfant,B24,7
+enfant:B28,enfant,B28,1
+enfant:B32,enfant,B32,2
+enfant:B36,enfant,B36,2
+enfant:B39,enfant,B39,8
+enfant:B40,enfant,B40,2
+enfant:B42,enfant,B42,8
+enfant:B43,enfant,B43,2
+enfant:B46,enfant,B46,2
+enfant:B49,enfant,B49,1
+enfant:B5,enfant,B5,2
+enfant:B50,enfant,B50,2
+enfant:B51,enfant,B51,8
+enfant:B52,enfant,B52,8
+enfant:B53,enfant,B53,1
+enfant:B56,enfant,B56,7
+enfant:B59,enfant,B59,1
+enfant:B61,enfant,B61,2
+enfant:B64,enfant,B64,2
+enfant:B65,enfant,B65,2
+enfant:B67,enfant,B67,8
+enfant:B68,enfant,B68,2
+enfant:B7,enfant,B7,2
+enfant:B72,enfant,B72,2
+enfant:B78,enfant,B78,2
+enfant:C02,enfant,C02,2
+groupe:C,groupe,C,32
+enfant:C03,enfant,C03,7
+enfant:C04,enfant,C04,8
+enfant:C06,enfant,C06,7
+enfant:C10,enfant,C10,8
+enfant:C12,enfant,C12,2
+enfant:C14,enfant,C14,3
+espèce:Pantoea spp,espèce,Pantoea spp,5
+enfant:C17,enfant,C17,8
+enfant:C20,enfant,C20,8
+enfant:C24,enfant,C24,8
+enfant:C31,enfant,C31,8
+enfant:C34,enfant,C34,8
+enfant:C38,enfant,C38,8
+enfant:C40,enfant,C40,2
+enfant:C42,enfant,C42,7
+enfant:C46,enfant,C46,8
+enfant:C48,enfant,C48,8
+enfant:C50,enfant,C50,3
+levure:Candida albicans,levure,Candida albicans,2
+enfant:C52,enfant,C52,8
+enfant:C55,enfant,C55,8
+enfant:C56,enfant,C56,7
+enfant:C57,enfant,C57,8
+enfant:C61,enfant,C61,8
+enfant:C63,enfant,C63,8
+enfant:C68,enfant,C68,2
+enfant:C69,enfant,C69,8
+enfant:C70,enfant,C70,8
+enfant:C73,enfant,C73,8
+enfant:C78,enfant,C78,8
+enfant:C87,enfant,C87,8
+enfant:C89,enfant,C89,3
+enfant:C90,enfant,C90,7
+enfant:CA276,enfant,CA276,2
+groupe:CA,groupe,CA,37
+enfant:CA278,enfant,CA278,8
+enfant:CA279,enfant,CA279,8
+enfant:CA290,enfant,CA290,2
+enfant:CA291,enfant,CA291,1
+enfant:CA292,enfant,CA292,3
+espèce:Acinetobacter,espèce,Acinetobacter,3
+espèce:Micrococcus spp,espèce,Micrococcus spp,6
+enfant:CA293,enfant,CA293,9
+enfant:CA295,enfant,CA295,2
+enfant:CA298,enfant,CA298,8
+enfant:CA299,enfant,CA299,11
+espèce:Pseudomonas spp,espèce,Pseudomonas spp,11
+levure:Candida spp,levure,Candida spp,3
+enfant:CA300,enfant,CA300,9
+enfant:CA301,enfant,CA301,7
+enfant:CA302,enfant,CA302,7
+enfant:CA304,enfant,CA304,9
+espèce:Proteus spp,espèce,Proteus spp,6
+enfant:CA305,enfant,CA305,8
+enfant:CA309,enfant,CA309,8
+enfant:CA313,enfant,CA313,7
+enfant:CA314,enfant,CA314,8
+enfant:CA315,enfant,CA315,9
+enfant:CA319,enfant,CA319,2
+enfant:CA323,enfant,CA323,2
+enfant:CA324,enfant,CA324,7
+enfant:CA326,enfant,CA326,2
+enfant:CA330,enfant,CA330,8
+enfant:CA334,enfant,CA334,2
+enfant:CA337,enfant,CA337,8
+enfant:CA339,enfant,CA339,3
+espèce:Enterobacter spp,espèce,Enterobacter spp,6
+enfant:CA342,enfant,CA342,3
+espèce:Escherichia coli,espèce,Escherichia coli,6
+enfant:CA343,enfant,CA343,1
+enfant:CA345,enfant,CA345,2
+enfant:CA348,enfant,CA348,7
+enfant:CA349,enfant,CA349,2
+enfant:CA352,enfant,CA352,9
+enfant:CA355,enfant,CA355,1
+enfant:CA356,enfant,CA356,8
+enfant:CA357,enfant,CA357,4
+espèce:Aeromonas spp,espèce,Aeromonas spp,7
+enfant:CA358,enfant,CA358,9
+enfant:CB195,enfant,CB195,9
+groupe:CB,groupe,CB,37
+enfant:CB196,enfant,CB196,2
+enfant:CB200,enfant,CB200,2
+enfant:CB202,enfant,CB202,8
+enfant:CB205,enfant,CB205,2
+enfant:CB211,enfant,CB211,9
+enfant:CB212,enfant,CB212,8
+enfant:CB213,enfant,CB213,2
+enfant:CB214,enfant,CB214,2
+enfant:CB215,enfant,CB215,3
+espèce:Serratia spp,espèce,Serratia spp,8
+enfant:CB216,enfant,CB216,2
+enfant:CB217,enfant,CB217,8
+enfant:CB223,enfant,CB223,2
+enfant:CB227,enfant,CB227,3
+enfant:CB232,enfant,CB232,2
+enfant:CB233,enfant,CB233,7
+enfant:CB236,enfant,CB236,8
+enfant:CB240,enfant,CB240,8
+enfant:CB241,enfant,CB241,3
+enfant:CB243,enfant,CB243,2
+enfant:CB245,enfant,CB245,2
+enfant:CB247,enfant,CB247,8
+enfant:CB248,enfant,CB248,9
+enfant:CB249,enfant,CB249,2
+espèce:Klebsiella spp,espèce,Klebsiella spp,6
+enfant:CB250,enfant,CB250,8
+enfant:CB252,enfant,CB252,2
+enfant:CB253,enfant,CB253,2
+enfant:CB254,enfant,CB254,9
+enfant:CB256,enfant,CB256,8
+enfant:CB257,enfant,CB257,2
+enfant:CB260,enfant,CB260,8
+enfant:CB261,enfant,CB261,2
+enfant:CB265,enfant,CB265,8
+enfant:CB268,enfant,CB268,2
+enfant:CB270,enfant,CB270,8
+enfant:CB272,enfant,CB272,2
+enfant:CB37,enfant,CB37,1
+enfant:E06,enfant,E06,3
+groupe:E,groupe,E,18
+enfant:E1,enfant,E1,2
+enfant:E10,enfant,E10,2
+enfant:E11,enfant,E11,2
+enfant:E12,enfant,E12,9
+enfant:E13,enfant,E13,2
+enfant:E16,enfant,E16,3
+espèce:Hafnia alvei,espèce,Hafnia alvei,7
+enfant:E16',enfant,E16',2
+enfant:E2,enfant,E2,3
+enfant:E20,enfant,E20,2
+enfant:E21,enfant,E21,9
+enfant:E23,enfant,E23,3
+enfant:E3,enfant,E3,9
+enfant:E4,enfant,E4,2
+enfant:E60,enfant,E60,3
+enfant:E7,enfant,E7,3
+enfant:E8,enfant,E8,1
+enfant:E9,enfant,E9,1
+enfant:M01,enfant,M01,7
+groupe:M,groupe,M,54
+enfant:M02,enfant,M02,9
+enfant:M03,enfant,M03,8
+enfant:M07,enfant,M07,2
+enfant:M08,enfant,M08,8
+enfant:M100,enfant,M100,2
+enfant:M11,enfant,M11,1
+enfant:M12,enfant,M12,7
+enfant:M14,enfant,M14,4
+enfant:M18,enfant,M18,7
+enfant:M19,enfant,M19,8
+enfant:M20,enfant,M20,7
+enfant:M21,enfant,M21,2
+enfant:M24,enfant,M24,2
+enfant:M27,enfant,M27,9
+enfant:M29,enfant,M29,7
+enfant:M32,enfant,M32,8
+enfant:M33,enfant,M33,2
+enfant:M34,enfant,M34,2
+enfant:M35,enfant,M35,8
+enfant:M40,enfant,M40,10
+enfant:M42,enfant,M42,2
+enfant:M43,enfant,M43,9
+enfant:M44,enfant,M44,2
+enfant:M46,enfant,M46,8
+enfant:M48,enfant,M48,3
+enfant:M50,enfant,M50,2
+enfant:M51,enfant,M51,1
+enfant:M56,enfant,M56,7
+enfant:M57,enfant,M57,1
+enfant:M58,enfant,M58,2
+enfant:M59,enfant,M59,3
+enfant:M64,enfant,M64,8
+enfant:M65,enfant,M65,7
+enfant:M68,enfant,M68,8
+enfant:M70,enfant,M70,2
+enfant:M71,enfant,M71,3
+enfant:M72,enfant,M72,4
+enfant:M73,enfant,M73,8
+enfant:M74,enfant,M74,2
+enfant:M75,enfant,M75,2
+enfant:M78,enfant,M78,8
+enfant:M80,enfant,M80,1
+enfant:M81,enfant,M81,8
+enfant:M83,enfant,M83,2
+enfant:M85,enfant,M85,3
+enfant:M86,enfant,M86,8
+enfant:M87,enfant,M87,1
+enfant:M94,enfant,M94,1
+enfant:M95,enfant,M95,7
+enfant:M96,enfant,M96,2
+enfant:M97,enfant,M97,8
+enfant:M98,enfant,M98,8
+enfant:M99,enfant,M99,7
+enfant:SA03,enfant,SA03,2
+groupe:SA,groupe,SA,34
+enfant:SA06,enfant,SA06,1
+enfant:SA07,enfant,SA07,8
+enfant:SA1,enfant,SA1,2
+enfant:SA13,enfant,SA13,9
+enfant:SA14,enfant,SA14,2
+enfant:SA14B,enfant,SA14B,1
+enfant:SA19,enfant,SA19,1
+enfant:SA20,enfant,SA20,8
+enfant:SA22,enfant,SA22,9
+enfant:SA24,enfant,SA24,2
+enfant:SA25,enfant,SA25,8
+enfant:SA31,enfant,SA31,2
+enfant:SA35,enfant,SA35,2
+enfant:SA36,enfant,SA36,2
+enfant:SA38,enfant,SA38,2
+enfant:SA44,enfant,SA44,2
+enfant:SA50,enfant,SA50,2
+enfant:SA51,enfant,SA51,2
+enfant:SA62,enfant,SA62,2
+enfant:SA64,enfant,SA64,2
+enfant:SA70,enfant,SA70,11
+enfant:SA75,enfant,SA75,3
+enfant:SA78,enfant,SA78,8
+enfant:SA82,enfant,SA82,2
+enfant:SA85,enfant,SA85,2
+enfant:SA86,enfant,SA86,2
+enfant:SA87,enfant,SA87,1
+enfant:SA88,enfant,SA88,3
+enfant:SA89,enfant,SA89,2
+enfant:SA92,enfant,SA92,2
+enfant:SA93,enfant,SA93,2
+enfant:SA97,enfant,SA97,2
+espèce:Streptococcus spp,espèce,Streptococcus spp,5
+enfant:SA98,enfant,SA98,1
+enfant:SAX010,enfant,SAX010,2
+groupe:SAX,groupe,SAX,10
+enfant:SAX012,enfant,SAX012,2
+enfant:SAX013,enfant,SAX013,9
+enfant:SAX016,enfant,SAX016,2
+enfant:SAX02,enfant,SAX02,2
+enfant:SAX03,enfant,SAX03,1
+enfant:SAX04,enfant,SAX04,9
+enfant:SAX06,enfant,SAX06,2
+enfant:SAX08,enfant,SAX08,2
+enfant:SAX09,enfant,SAX09,2
+enfant:SB03,enfant,SB03,2
+groupe:SB,groupe,SB,41
+enfant:SB05,enfant,SB05,2
+enfant:SB12,enfant,SB12,2
+espèce:Providencia spp,espèce,Providencia spp,5
+enfant:SB14,enfant,SB14,8
+enfant:SB19,enfant,SB19,2
+enfant:SB22,enfant,SB22,2
+enfant:SB29,enfant,SB29,9
+enfant:SB35,enfant,SB35,8
+enfant:SB36,enfant,SB36,1
+enfant:SB38,enfant,SB38,3
+enfant:SB40,enfant,SB40,2
+enfant:SB42,enfant,SB42,8
+enfant:SB43,enfant,SB43,2
+enfant:SB45,enfant,SB45,1
+enfant:SB47,enfant,SB47,2
+enfant:SB52,enfant,SB52,1
+enfant:SB53,enfant,SB53,10
+enfant:SB54,enfant,SB54,3
+enfant:SB55,enfant,SB55,2
+enfant:SB59,enfant,SB59,2
+enfant:SB61,enfant,SB61,2
+enfant:SB63,enfant,SB63,2
+enfant:SB64,enfant,SB64,2
+enfant:SB65,enfant,SB65,2
+enfant:SB67,enfant,SB67,2
+enfant:SB69,enfant,SB69,2
+enfant:SB70,enfant,SB70,2
+enfant:SB71,enfant,SB71,2
+enfant:SB72,enfant,SB72,3
+enfant:SB73,enfant,SB73,2
+enfant:SB74,enfant,SB74,8
+enfant:SB75,enfant,SB75,9
+enfant:SB80,enfant,SB80,1
+enfant:SB85,enfant,SB85,9
+enfant:SB87,enfant,SB87,2
+enfant:SB88,enfant,SB88,3
+enfant:SB89,enfant,SB89,2
+enfant:SB90,enfant,SB90,2
+enfant:SB94,enfant,SB94,8
+enfant:SB95,enfant,SB95,2
+enfant:SB98,enfant,SB98,2
+antibiotique:amikacine,antibiotique,amikacine,122
+antibiotique:rifampicine,antibiotique,rifampicine,122
+antibiotique:nitrofurantoïne,antibiotique,nitrofurantoïne,121
+"antibiotique:PRL (bêta-lactamine, identité à confirmer)",antibiotique,"PRL (bêta-lactamine, identité à confirmer)",122
+antibiotique:oxacilline,antibiotique,oxacilline,122
+antibiotique:novobiocine,antibiotique,novobiocine,31
+caractère:coagulase,caractère,coagulase,1
+caractère:uréase,caractère,uréase,7
+caractère:biofilm,caractère,biofilm,6
+caractère:hémolysine,caractère,hémolysine,3
+caractère:Gram positif,caractère,Gram positif,5
+statut:uropathogène reconnu,statut,uropathogène reconnu,9
+caractère:résistance intrinsèque à la novobiocine,caractère,résistance intrinsèque à la novobiocine,1
+caractère:fimbriae de type 1 (FimH),caractère,fimbriae de type 1 (FimH),3
+caractère:mobilité,caractère,mobilité,8
+caractère:Gram négatif,caractère,Gram négatif,11
+caractère:capsule,caractère,capsule,2
+caractère:essaimage,caractère,essaimage,1
+caractère:oxydase,caractère,oxydase,2
+classe:pénicilline M,classe,pénicilline M,3
+cible:protéines liant la pénicilline,cible,protéines liant la pénicilline,4
+processus:paroi,processus,paroi,2
+classe:bêta-lactamine,classe,bêta-lactamine,4
+classe:aminoside,classe,aminoside,3
+cible:ribosome 30S,cible,ribosome 30S,2
+processus:traduction,processus,traduction,1
+classe:rifamycine,classe,rifamycine,3
+cible:ARN polymérase bêta,cible,ARN polymérase bêta,2
+processus:transcription,processus,transcription,1
+classe:nitrofurane,classe,nitrofurane,2
+cible:cibles multiples,cible,cibles multiples,2
+processus:plusieurs processus,processus,plusieurs processus,1
+classe:aminocoumarine,classe,aminocoumarine,2
+cible:ADN gyrase B,cible,ADN gyrase B,2
+processus:réplication,processus,réplication,1
+mécanisme:PLP2a (gène mecA),mécanisme,PLP2a (gène mecA),2
+mécanisme:pénicillinase (blaZ),mécanisme,pénicillinase (blaZ),1
+mécanisme:mutation rpoB,mécanisme,mutation rpoB,1
+mécanisme:enzyme modifiant l'aminoside,mécanisme,enzyme modifiant l'aminoside,1
+mécanisme hôte:œufs dans la paroi vésicale,mécanisme hôte,œufs dans la paroi vésicale,2
+mécanisme hôte:uroplakines et jonctions serrées réprimées,mécanisme hôte,uroplakines et jonctions serrées réprimées,2
+mécanisme hôte:barrière urothéliale fragilisée,mécanisme hôte,barrière urothéliale fragilisée,2
+mécanisme hôte:hématurie,mécanisme hôte,hématurie,2
+statut:colonisation bactérienne,statut,colonisation bactérienne,2

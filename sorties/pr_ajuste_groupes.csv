@@ -1,0 +1,4 @@
+facteur,PR ajusté,IC 95% bas,IC 95% haut,p,n,groupes,méthode,statut
+"Schistosomiase positive (ajustée âge, sexe)",0.9663972575230819,0.7590726035650173,1.2303482630803972,0.7814530731327676,323,10,"Poisson modifié, variance sandwich groupée",exploratoire : faible nombre de groupes indépendants
+Âge (+1 année),1.0699456862866046,1.0099630947443894,1.1334906964031646,0.021632929333765635,323,10,"Poisson modifié, variance sandwich groupée",exploratoire : faible nombre de groupes indépendants
+Sexe masculin (réf. féminin),0.49866808937938534,0.35028730146928133,0.7099025923070577,0.00011277180247515358,323,10,"Poisson modifié, variance sandwich groupée",exploratoire : faible nombre de groupes indépendants

@@ -1,0 +1,10 @@
+de,vers,mesure,valeur,IC bas,IC haut,p,n,note,q (BH),significatif
+Schistosomiase,Culture bactérienne positive,rapport de prévalence,0.8955897435897436,0.6957136916854321,1.152889469344819,0.42907384642901675,324,,0.5971978426339246,False
+Charge parasitaire lourde,Culture bactérienne positive,rapport de prévalence,0.8734561213434453,0.6270697364649923,1.2166519153247761,0.4644872109374969,210,parmi les enfants parasités avec comptage,0.5971978426339246,False
+Charge parasitaire (continue),Culture bactérienne positive,rho de Spearman,-0.07489609788197783,,,0.27996962582667967,210,charge en continu,0.5039453264880234,False
+Schistosomiase,Portage de S. aureus,rapport de prévalence,0.9283636363636364,0.619971829300599,1.3901583920266056,0.7687810657908587,324,,0.7809671965133351,False
+Charge parasitaire (continue),Nombre de résistances,rho de Spearman,-0.03220630319510096,,,0.7809671965133351,77,enfants parasités avec antibiogramme,0.7809671965133351,False
+Groupe scolaire,Culture bactérienne positive,V de Cramér,0.4506161635074399,,,1.0126357771207042e-10,324,,3.037907331362113e-10,True
+Groupe scolaire,Portage de S. aureus,V de Cramér,0.49028019825512764,,,4.2540269182903557e-13,324,,1.9143121132306603e-12,True
+Groupe scolaire,Profil d'antibiogramme identique,écart de concordance,0.10916660628793412,,,2.4465053679142542e-20,121,24.1 % intra-groupe contre 13.2 % inter-groupe,2.201854831122829e-19,True
+Sexe masculin,Culture bactérienne positive,rapport de prévalence,0.5020142725598526,0.3971484895509481,0.6345695287391189,2.2974958786286808e-09,324,témoin positif : facteur le plus fort du jeu,5.169365726914532e-09,True

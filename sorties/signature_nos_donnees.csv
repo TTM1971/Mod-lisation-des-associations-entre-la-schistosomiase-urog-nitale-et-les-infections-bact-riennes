@@ -1,0 +1,7 @@
+Jeu,cible,modèle,n,positifs,plis,AUC,IC bas,IC haut,p (permutation intra-groupe),remarque
+nos données,Diagnostic : infecté vs non infecté,Régression logistique,324,250,10,0.5609861100801503,0.45141902117436655,0.6742639329366884,0.18543046357615894,
+nos données,Diagnostic : infecté vs non infecté,Forêt aléatoire,324,250,10,0.5835405282711783,0.45790095546814297,0.7133638062960431,0.06622516556291391,
+nos données,Diagnostic : infecté vs non infecté,Gradient boosting,324,250,10,0.5380107582046436,0.4372647784040006,0.6458156562434814,0.2980132450331126,
+nos données,Stade : charge lourde vs légère,Régression logistique,210,71,9,0.44529602624703407,0.39048751407871524,0.49641719358569325,0.7682119205298014,
+nos données,Stade : charge lourde vs légère,Forêt aléatoire,210,71,9,0.32283132702476913,0.25373255967072905,0.3803308577342603,1.0,
+nos données,Stade : charge lourde vs légère,Gradient boosting,210,71,9,0.48458480652444513,0.3888074545920566,0.582385637211906,0.6291390728476821,

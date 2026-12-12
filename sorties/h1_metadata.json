@@ -1,0 +1,12 @@
+{
+  "n_brut": 342,
+  "n_positifs_brut": 265,
+  "n_analytiques": 226,
+  "n_bacteries_positives": 101,
+  "protocole": "reconstruction explicite, pas reproduction certifiée des notebooks historiques",
+  "cible": "culture bactérienne positive dérivée des 16 espèces, Candida exclu",
+  "splits": "5 plis x 10 repetitions",
+  "epochs_GNN": 70,
+  "graphe": "knn k=5 union, transductif sans étiquettes de test",
+  "controle": "modèle sans arêtes / mêmes partitions"
+}

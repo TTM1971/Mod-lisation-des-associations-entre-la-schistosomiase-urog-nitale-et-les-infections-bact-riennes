@@ -1,0 +1,4 @@
+interaction,coefficient,rapport de vraisemblance,p,détectée
+âge × sexe,0.0408,0.102,0.75,non
+âge × charge,0.0058,0.026,0.872,non
+sexe × charge,-0.235,1.41,0.235,non
